@@ -48,14 +48,14 @@ def write_table(ws, headers, rows, widths=None, numcols=(), datecols=(), wrapcol
 
 def primary_flags(data):
     """T1 (goal amendment 1): a period (months + end date) presented in more than one report of a
-    company is 'כן' only in the latest report (Q2 2026); every other row is 'כן'."""
+    company is 'כן' only in the latest qualifying report."""
     out = {}
     for iss, reps in data.items():
         seen = {}
-        for q in ("Q1", "Q2"):
+        for q in L.QUARTERS:
             for c in (reps.get(q) or {}).get("columns", []):
                 seen.setdefault((c["months"], c["end"]), []).append(q)
-        for q in ("Q1", "Q2"):
+        for q in L.QUARTERS:
             for c in (reps.get(q) or {}).get("columns", []):
                 qs = seen[(c["months"], c["end"])]
                 out[(iss, q, c["key"])] = "כן" if q == max(qs) else "לא"
@@ -86,7 +86,7 @@ def build(pilot=False, draft=False):
                   "קובץ צילומי מסך (נתיב יחסי)"])
     rows = []
     for iss in issuers:
-        for q in ("Q1", "Q2"):
+        for q in L.QUARTERS:
             d = data[iss].get(q)
             if not d:
                 continue
@@ -116,7 +116,7 @@ def build(pilot=False, draft=False):
           "תקופה", "ערך", "מס' סעיף", "שם הסעיף", "הערת סיווג / נימוק"]
     rows2 = []
     for iss in issuers:
-        for q in ("Q1", "Q2"):
+        for q in L.QUARTERS:
             d = data[iss].get(q)
             if not d:
                 continue
@@ -147,14 +147,14 @@ def build(pilot=False, draft=False):
     h3 = ["נתיב יחסי", "מספר מנפיק", "חברה", "רבעון", "מספר דיווח", "מספר עמודים", "תפקיד", "בשימוש",
           "עמודי הדוח (המאוחד) על תזרימי המזומנים", "עמוד/י פעילות המימון", "הערות"]
     rows3 = []
-    base = L.baseline_files()
+    base = L.source_files()
     folders = sorted({rel.split("\\")[0] for rel in base}, key=lambda f: int(f.split(" - ")[0]))
     if pilot:
         folders = [f for f in folders if f.split(" - ")[0] in issuers]
     roles = L.load_roles()
     for folder in folders:
         iss = folder.split(" - ")[0]
-        reps = [data[iss][q] for q in ("Q1", "Q2") if iss in data and q in data[iss]]
+        reps = [data[iss][q] for q in L.QUARTERS if iss in data and q in data[iss]]
         for row in BC.file_inventory(folder, reps, roles):
             rows3.append([row["rel"], int(iss), L.restore_quotes(folder.split(" - ", 1)[1]), row["quarter"],
                           row["report_id"], row["pages"], row["role"], row["used"], row["cf_pages"], row["fin_pages"],
@@ -174,10 +174,19 @@ def build(pilot=False, draft=False):
                       f"קובץ טיוטה: {len(unver)} דוחות טרם אומתו ויזואלית (חילוץ אוטומטי).",
                       "ייווצר מחדש לאחר האימות."])
     for iss in issuers:
-        if "Q1" not in data[iss]:
-            d = data[iss]["Q2"]
-            rows4.append(["דוח חסר", int(iss), d["company_name"], "Q1 2026", "", "", None, None, None,
-                          L.MISSING_Q1_TEXT, "לא הורד מהאינטרנט (מחוץ להיקף)"])
+        d = data[iss]["Q2"]
+        for q in ("Q1", "Q3"):
+            if q not in data[iss]:
+                rows4.append(["דיווח חצי שנתי", int(iss), d["company_name"], q + " 2026", "", "", None, None, None,
+                              "במאיה לא נמצא דוח רבעוני נפרד עד 21.12.2026.",
+                              f"דיווח {d['report_id']}, טופס ת930: דוח חצי שנתי ליום 30.6.2026. "
+                              "נתוני המחצית נשמרו כפי שדווחו. אין השלמה חשבונית של רבעון חסר."])
+        for q, rep in data[iss].items():
+            ref = roles["files"][os.path.join(rep["company_folder"], rep["source_file"])]
+            if ref.get("prospectus") or ref.get("publisher"):
+                rows4.append(["השלמת מקור", int(iss), d["company_name"], rep["report_label"], "", "", None, None, None,
+                              f"דיווח {rep['report_id']}, עמ׳ {L.page_range_text(rep['cf_pages'])}",
+                              " ".join(rep.get("report_notes", [])) or ref["note"]])
     # special source decisions (roles.json): attachments used as the report, alternative versions, letters
     for rel, f in sorted(roles["files"].items(), key=lambda kv: (int(kv[1]["issuer"]), kv[0])):
         if pilot and f["issuer"] not in issuers:
@@ -188,7 +197,7 @@ def build(pilot=False, draft=False):
                           f"{f['file']} – {f['role']} ({'בשימוש' if f['used'] else 'לא בשימוש'})", f["note"]])
     # source irregularities recorded by the reviewers (override key "issues")
     for iss in issuers:
-        for q in ("Q1", "Q2"):
+        for q in L.QUARTERS:
             d = data[iss].get(q)
             for t in (d or {}).get("issues", []):
                 rows4.append(["חריגה בדוח המקור", int(iss), d["company_name"], d["report_label"], "", "", None, None,
@@ -196,15 +205,23 @@ def build(pilot=False, draft=False):
     for r in res:
         if r["status"] in ("MISMATCH", "INFO", "N/A"):
             kind = {"C1": "בדיקה C1 – אי התאמה", "C2": "בדיקה C2 – אי התאמה", "C3": "בדיקה C3 – אי התאמה",
-                    "C2-item": "בדיקה C2 ברמת סעיף – לידיעה"}.get(r["check"], r["check"])
+                    "C2-item": "בדיקה C2 ברמת סעיף – לידיעה",
+                    "C2-info": "בדיקה C2 – מידע מחוץ למימון",
+                    "C3-info": "בדיקה C3 – מידע מחוץ למימון"}.get(r["check"], r["check"])
             if r["status"] == "N/A":
                 kind = f"בדיקה {r['check']} – לא ניתנת לביצוע"
-            desc = {"C2-item": "רבעון 1 לפי דוח Q1 (3 חודשים) לעומת דוח Q2 (6 חודשים פחות 3 חודשים) – הסה\"כ תואם; "
-                               "הפרש בסעיף בודד"}.get(r["check"], r.get("note", ""))
+            desc = r.get("note", "")
+            if r["check"].startswith("C2"):
+                desc = ("מחצית לפי דוח Q2 לעומת 9 חודשים פחות יולי–ספטמבר לפי Q3."
+                        if "Q3" in r["report"] else "רבעון ראשון לפי Q1 לעומת 6 חודשים פחות אפריל–יוני לפי Q2.")
+            elif r["check"].startswith("C3"):
+                desc = "שנת 2025 כפי שהוצגה בדוח המוקדם לעומת הצגתה בדוח המאוחר."
+            if r["check"].endswith("-info"):
+                desc += " לידיעה בלבד – אינו חלק מסך תזרימי המימון."
             rows4.append([kind, int(r["issuer"]), r["company"], r["report"], r["period"], CK.key_label(r["key"]),
                           r.get("expected"), r.get("actual"), r.get("diff"), desc, r.get("explanation", "")])
     for iss in issuers:
-        for q in ("Q1", "Q2"):
+        for q in L.QUARTERS:
             d = data[iss].get(q)
             if d and any(x != 0 for x in d["check"]):
                 bad = [f"{c['label']}: {x:g}" for c, x in zip(d["columns"], d["check"]) if x != 0]
@@ -213,12 +230,13 @@ def build(pilot=False, draft=False):
                               "הערכים נרשמו כפי שהודפסו (ללא ערך איזון); הדוח המקורי עצמו אינו מתאזן – ההסבר בשורת "
                               "'בדיקה C1' של אותה עמודה"])
     # summary of checks
-    for chk in ("C1", "C2", "C3"):
+    for chk in ("C1", "C2", "C2-item", "C2-info", "C3", "C3-info"):
         rs = [r for r in res if r["check"] == chk]
         ok = sum(1 for r in rs if r["status"] == "OK")
-        bad = sum(1 for r in rs if r["status"] == "MISMATCH")
+        bad = sum(1 for r in rs if r["status"] in ("MISMATCH", "INFO"))
         rows4.append([f"סיכום בדיקה {chk}", None, "", "", "", "", None, None, None,
-                      f"{len(rs)} השוואות: {ok} תקינות, {bad} אי התאמות", ""])
+                      f"{len(rs)} השוואות: {ok} ללא פער, {bad} עם פער",
+                      "לידיעה בלבד; לא משנים את הסכומים שדווחו." if "-" in chk else ""])
     write_table(ws4, h4, rows4, widths=[26, 9, 22, 10, 28, 30, 13, 13, 11, 60, 90], numcols={6, 7, 8},
                 wrapcols={9, 10})
 
@@ -226,7 +244,7 @@ def build(pilot=False, draft=False):
     ws5 = wb.create_sheet("הסבר")
     ws5.sheet_view.rightToLeft = True
     legend = [
-        ("מטרה", "פירוט מדויק של תזרים המזומנים מפעילות מימון בדוח המאוחד על תזרימי המזומנים בכל דוח רבעוני (Q1/Q2 2026), "
+        ("מטרה", "תזרים המזומנים מפעילות מימון לפי דיווחים שפורסמו במאיה עד 21.12.2026, כולל (Q1–Q3 2026), "
                  "לכל עמודה (תקופה) שמוצגת בדוח, ל-14 סעיפים + 'אחר' + הסה\"כ המדווח."),
         ("מקור", "הדוח התמציתי המאוחד על תזרימי המזומנים של החברה המדווחת בלבד (לא מידע כספי נפרד לפי תקנה 38ד, "
                  "לא דוח הדירקטוריון ולא דוחות של חברות מוחזקות). חברה שאינה מציגה דוחות מאוחדים (1484) – הדוח על "
@@ -298,7 +316,7 @@ def build(pilot=False, draft=False):
                                    "כהתחייבות שוטפת לזמן קצר – סעיף 5; הלוואות לזמן ארוך (כולל חלויות שוטפות ומימון פרויקטים "
                                    "המסווג לזמן ארוך) – סעיפים 4/7; כשלא ניתן לשייך (יתרות שוטפות ולא שוטפות של אותם מלווים) – "
                                    "4/7 עם הערה. 'נטו' שפירושו בניכוי עלויות גיוס, כשהפירעונות בשורה נפרדת – קבלה ברוטו (4). "
-                                   "אותה שורה בדוח Q1 ובדוח Q2 משויכת לאותו סעיף."),
+                                   "אותה שורה מסווגת בעקביות בין הדוחות, בכפוף לשינוי בהצגה או במהות המכשיר."),
         ("סיכומי ביניים", "סיכומי ביניים בתוך סעיף המימון אינם סעיפים ('סיכום ביניים – לא נכלל'); אין ספירה כפולה."),
         ("(*) סעיפים 11 ו-13", "כוללים רק סכומים המוצגים בפעילות מימון. ריבית/דיבידנד ששולמו שסווגו בפעילות שוטפת או "
                                "השקעה מוצגים בשורות (*) 'לידיעה בלבד' (לא נכללים בסכום), עם ציון הסעיף. אם לא מוצגים "
@@ -322,27 +340,50 @@ def build(pilot=False, draft=False):
                       "הצגה מחדש/סיווג מחדש; כשהסימון מופיע רק בסעיפים אחרים או בביאור כללי – הערת עמודה בלבד."),
         ("בדיקה", "בכל עמודה: סכום הסעיפים 1–14 + אחר פחות הסה\"כ המדווח = 0. ערך שונה מ-0 מותר רק כשהדוח המקורי עצמו "
                   "אינו מתאזן (למשל הפרש עיגול) – הערכים נרשמו כמודפס וההסבר בגיליון 'חסרים והערות'."),
-        ("בדיקות עקביות", "C1 – התאמה לסה\"כ בכל עמודה; C2 – רבעון 1 בדוח Q1 = 6 חודשים פחות 3 חודשים בדוח Q2 (2026 ו-2025); "
-                          "C3 – שנת 2025 זהה בשני הדוחות (סה\"כ וכל סעיף). אי התאמות – בגיליון 'חסרים והערות'."),
+        ("בדיקות עקביות", "C1 – סכום השורות לעומת הסך המדווח בכל עמודה. C2 – רבעון 1 לעומת מחצית פחות רבעון 2, "
+                          "ומחצית לעומת 9 חודשים פחות רבעון 3, הן ב-2026 והן ב-2025. C3 – שנת 2025 בכל זוג דוחות. "
+                          "נבדקו גם סעיפים ושורות מידע (*). ב'חסרים והערות' הפרש = בפועל פחות צפוי; בהשוואה בין דוחות "
+                          "הדוח המוקדם בעמודת בפועל וההשוואה מהמאוחר בעמודת צפוי."),
         ("עמודות גיליון 'נתונים'", "שורה לכל חברה × דוח × תקופה; 'עמודי PDF' = מספר העמוד הפיזי בקובץ (החל מ-1); "
                                    "'קובץ צילומי מסך' = הנתיב היחסי לקובץ ה-PDF עם צילומי המסך בתיקיית החברה."),
-        (PRIMARY_COL, "'כן' / 'לא'. תקופה מזוהה לפי מספר החודשים ותאריך סוף התקופה. תקופה שמוצגת ביותר מדוח אחד של "
-                      "אותה חברה (בדרך כלל שנת 2025, המוצגת גם בדוח Q1 וגם בדוח Q2) מסומנת 'כן' רק בשורה מהדוח המאוחר "
-                      "(Q2 2026) ו'לא' בשורות מהדוחות האחרים; כל שאר השורות 'כן'. סינון על 'כן' מחזיר כל תקופה של כל "
-                      "חברה פעם אחת בלבד (למשל לצורך טבלת ציר ללא ספירה כפולה)."),
+        (PRIMARY_COL, "לכל מנפיק, מספר חודשים ותאריך סיום – 'כן' פעם אחת בדוח המאוחר ביותר שמציג את התקופה. "
+                      "לדוגמה, לשנת 2025 ייבחר Q3 אם פורסם, אחרת Q2. שאר ההצגות נשמרות עם 'לא'. "
+                      "סינון על 'כן' מונע ספירה כפולה בטבלת ציר."),
         ("טווח חודשים בתווית", "לעמודה של 3 חודשים שאינה התקופה המצטברת מתחילת השנה (למשל 3 החודשים שהסתיימו ב-30.06 "
                                "בדוח Q2, לצד עמודת 6 החודשים) נוסף טווח החודשים בסוגריים, למשל "
-                               "'3 חודשים שהסתיימו ב-30.06.2026 (אפריל–יוני)'; בעמודה מוצגת מחדש '(מוצג מחדש)' בא אחריו."),
+                               "'3 חודשים שהסתיימו ב-30.06.2026 (אפריל–יוני)' או '3 חודשים שהסתיימו ב-30.09.2026 "
+                               "(יולי–ספטמבר)'; בעמודה מוצגת מחדש '(מוצג מחדש)' בא אחריו."),
+        ("היקף ומקורות", "86 מנפיקים. 81 דוחות מרץ, 86 דוחות יוני ו-81 דוחות ספטמבר. חמישה מדווחים חצי-שנתית. "
+                        "חמשת דוחות מרץ שנוספו אותרו בתשקיפים. דוח אקרו נכלל בקובץ ישראל קנדה לאחר המיזוג; "
+                        "דוח כל חברה נמדד בנפרד. תקופת הדוח השנתי 2026 טרם הסתיימה במועד החתך."),
+        ("שימור גרסאות", "כל עמודת השוואה שייכת לדוח שבו פורסמה. אין איזון מלאכותי של פערים או החלפת נתון היסטורי "
+                         "על סמך הפרש בלבד. ב-1622 שורת הלוואות משותף משקפת מכשירים שונים בין השנים; "
+                         "המיפוי לפי עמודה מפורט בגיליון המיפוי. פירוט האסמכתאות נמצא ב-"
+                         ".goals/cashflow-update-dec-2026/coverage.csv."),
     ]
     for k, v in more:
         ws5.cell(row=r, column=1, value=k).font = F_HDR
         ws5.cell(row=r, column=2, value=v).alignment = WRAP
         ws5.merge_cells(start_row=r, start_column=2, end_row=r, end_column=3)
-        ws5.row_dimensions[r].height = max(30, 15 * (len(v) // 125 + 1))
+        ws5.cell(row=r, column=1).alignment = WRAP
+        ws5.row_dimensions[r].height = max(46, 16 * (len(v) // 106 + 2))
         r += 1
-    ws5.column_dimensions["A"].width = 24
+    ws5.column_dimensions["A"].width = 29
     ws5.column_dimensions["B"].width = 48
     ws5.column_dimensions["C"].width = 100
+    for n in [3, 4, 5, 6]:
+        ws5.row_dimensions[n].height = 54
+    for n in range(9, 27):
+        ws5.cell(n, 2).alignment = WRAP
+    for sh, columns in [(ws, ("B", "C", "E", "G", "AE", "AG", "AJ")),
+                        (ws2, ("B", "D", "H", "K")), (ws3, ("A", "C", "G")),
+                        (ws4, ("A", "C", "D", "E", "F"))]:
+        for col in columns:
+            for cell in sh[col][1:]:
+                cell.alignment = WRAP
+    ws.row_dimensions[1].height = 90
+    ws.column_dimensions["G"].width = 39
+    ws4.column_dimensions["D"].width = 14
 
     wb.properties.creator = "fcf pipeline"
     wb.properties.title = "סיכום פירוט תזרים מימון 2026 - כל החברות"

@@ -1,0 +1,1077 @@
+{
+ "issuer": "1502",
+ "company_folder": "1502 - מירלנד דיוולופמנט קורפריישן פי אל סי",
+ "company_name": "מירלנד דיוולופמנט קורפריישן פי אל סי",
+ "quarter": "Q3",
+ "report_label": "Q3 2026",
+ "report_id": "1785514",
+ "source_file": "1502_מירלנד דיוולופמנט קורפריישן פי אל סי_2026_Q3_1785514.pdf",
+ "page_count": 107,
+ "cf_pages": [
+  42,
+  43
+ ],
+ "fin_pages": [
+  43
+ ],
+ "header_page": 43,
+ "fin_heading": {
+  "page": 43,
+  "text": "תזרימי מזומנים מפעילות מימון",
+  "bbox": [
+   400.63,
+   299.75,
+   535.92,
+   311.75
+  ]
+ },
+ "units": {
+  "units_text": "אלפי דולר ארה\"ב",
+  "currency": "דולר ארה\"ב",
+  "units": "אלפים"
+ },
+ "columns": [
+  {
+   "key": "c1",
+   "header_text": "ל-9 החודשים שהסתיימו ביום 30 בספטמבר 2026",
+   "months": 9,
+   "end": "2026-09-30",
+   "restated": false,
+   "audit": "",
+   "label": "9 חודשים שהסתיימו ב-30.09.2026"
+  },
+  {
+   "key": "c2",
+   "header_text": "ל-9 החודשים שהסתיימו ביום 30 בספטמבר 2025",
+   "months": 9,
+   "end": "2025-09-30",
+   "restated": false,
+   "audit": "",
+   "label": "9 חודשים שהסתיימו ב-30.09.2025"
+  },
+  {
+   "key": "c3",
+   "header_text": "ל-3 החודשים שהסתיימו ביום 30 בספטמבר 2026 בלתי מבוקר אלפי דולר ארה\"ב",
+   "months": 3,
+   "end": "2026-09-30",
+   "restated": false,
+   "audit": "בלתי מבוקר",
+   "label": "3 חודשים שהסתיימו ב-30.09.2026"
+  },
+  {
+   "key": "c4",
+   "header_text": "ל-3 החודשים שהסתיימו ביום 30 בספטמבר 2025",
+   "months": 3,
+   "end": "2025-09-30",
+   "restated": false,
+   "audit": "",
+   "label": "3 חודשים שהסתיימו ב-30.09.2025"
+  },
+  {
+   "key": "c5",
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025 מבוקר",
+   "months": 12,
+   "end": "2025-12-31",
+   "restated": false,
+   "audit": "מבוקר",
+   "label": "שנה שהסתיימה ב-31.12.2025"
+  }
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "page": 43,
+   "text": "פירעון הלוואות מתאגידים בנקאיים ואחרים",
+   "item": 7,
+   "note": "",
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "raw": [
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "bbox": [
+    107.3,
+    325.31,
+    535.88,
+    337.79
+   ],
+   "flags": []
+  },
+  {
+   "n": 2,
+   "page": 43,
+   "text": "מזומנים נטו ששימשו לפעילות מימון",
+   "item": "total",
+   "note": "",
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "raw": [
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "bbox": [
+    107.3,
+    352.07,
+    535.95,
+    364.55
+   ],
+   "flags": []
+  }
+ ],
+ "outside": [
+  {
+   "info": "interest",
+   "section": "פעילות שוטפת",
+   "page": 42,
+   "text": "ריבית ששולמה",
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "raw": [
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "bbox": [
+    107.3,
+    574.57,
+    535.98,
+    587.08
+   ]
+  }
+ ],
+ "page_info": {
+  "42": {
+   "ncol": 5,
+   "layout": "rtl",
+   "spans": [
+    [
+     301.1340026855469,
+     334.8100280761719
+    ],
+    [
+     249.41400146484375,
+     280.9100341796875
+    ],
+    [
+     192.6540069580078,
+     221.38998413085938
+    ],
+    [
+     135.9840087890625,
+     167.47998046875
+    ],
+    [
+     79.2280044555664,
+     110.72400665283203
+    ]
+   ],
+   "headers": [
+    "ל-9 החודשים שהסתיימו ביום 30 בספטמבר 2026",
+    "ל-9 החודשים שהסתיימו ביום 30 בספטמבר 2025",
+    "ל-3 החודשים שהסתיימו ביום 30 בספטמבר 2026 בלתי מבוקר אלפי דולר ארה\"ב",
+    "ל-3 החודשים שהסתיימו ביום 30 בספטמבר 2025",
+    "לשנה שהסתיימה ביום 31 בדצמבר 2025 מבוקר"
+   ],
+   "title_text": "MIRLAND DEVELOPMENT CORPORATION PLC | דוחות מאוחדים על תזרימי המזומנים",
+   "title_y": [
+    28.805633544921875,
+    68.81995391845703
+   ],
+   "header_y": [
+    87.19995880126953,
+    179.47998046875
+   ],
+   "header_x": [
+    56.880001068115234,
+    538.6661376953125
+   ],
+   "content_x": [
+    56.880001068115234,
+    538.6661376953125
+   ],
+   "printed_page": 10,
+   "first_body_y0": 181.27996826171875,
+   "label_right_limit": 334.8100280761719,
+   "label_right_edge": 538.6343383789062,
+   "pitch": 26.040008544921875,
+   "page_rect": [
+    595.3200073242188,
+    842.0399780273438
+   ]
+  },
+  "43": {
+   "ncol": 5,
+   "layout": "rtl",
+   "spans": [
+    [
+     306.05401611328125,
+     334.8100280761719
+    ],
+    [
+     255.52999877929688,
+     280.8380126953125
+    ],
+    [
+     187.7340087890625,
+     221.38998413085938
+    ],
+    [
+     135.9840087890625,
+     164.71998596191406
+    ],
+    [
+     85.34400177001953,
+     110.64800262451172
+    ]
+   ],
+   "headers": [
+    "ל-9 החודשים שהסתיימו ביום 30 בספטמבר 2026",
+    "ל-9 החודשים שהסתיימו ביום 30 בספטמבר 2025",
+    "ל-3 החודשים שהסתיימו ביום 30 בספטמבר 2026 בלתי מבוקר אלפי דולר ארה\"ב",
+    "ל-3 החודשים שהסתיימו ביום 30 בספטמבר 2025",
+    "לשנה שהסתיימה ביום 31 בדצמבר 2025 מבוקר"
+   ],
+   "title_text": "MIRLAND DEVELOPMENT CORPORATION PLC | דוחות מאוחדים על תזרימי המזומנים",
+   "title_y": [
+    28.805633544921875,
+    68.81995391845703
+   ],
+   "header_y": [
+    87.19995880126953,
+    179.47998046875
+   ],
+   "header_x": [
+    56.880001068115234,
+    538.6661376953125
+   ],
+   "content_x": [
+    56.880001068115234,
+    538.6661376953125
+   ],
+   "printed_page": 11,
+   "first_body_y0": 181.27996826171875,
+   "label_right_limit": 334.8100280761719,
+   "label_right_edge": 538.6343383789062,
+   "pitch": 27.239990234375,
+   "page_rect": [
+    595.3200073242188,
+    842.0399780273438
+   ]
+  }
+ },
+ "fin_limits": {
+  "43": [
+   284.99,
+   379.31
+  ]
+ },
+ "context_sections": {
+  "42": [
+   "פעילות שוטפת"
+  ],
+  "43": [
+   "פעילות השקעה",
+   "פעילויות שלא במזומן"
+  ]
+ },
+ "other_cf_pages": {
+  "solo": [
+   78,
+   79
+  ],
+  "board": []
+ },
+ "layout": "rtl",
+ "flags": [
+  "דוחות נוספים בקובץ (סולו/מוחזקות וכד') בעמודים: [11, 12]; [61, 62]; [65, 66]"
+ ],
+ "all_rows": [
+  {
+   "page": 42,
+   "label": "תזרימי מזומנים מפעילות שוטפת",
+   "kind": "heading",
+   "section": "operating",
+   "values": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    393.67,
+    181.28,
+    535.92,
+    193.28
+   ]
+  },
+  {
+   "page": 42,
+   "label": "רווח נקי (הפסד)",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    -17165,
+    4931,
+    -9019,
+    -2919,
+    2917
+   ],
+   "bbox": [
+    88.1,
+    206.84,
+    536.01,
+    219.2
+   ]
+  },
+  {
+   "page": 42,
+   "label": "התאמות הדרושות להצגת תזרימי מזומנים",
+   "kind": "text",
+   "section": "operating",
+   "values": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    353.71,
+    233.96,
+    535.85,
+    245.96
+   ]
+  },
+  {
+   "page": 42,
+   "label": "מפעילות שוטפת:",
+   "kind": "heading",
+   "section": "operating",
+   "values": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    452.62,
+    247.07,
+    527.51,
+    259.07
+   ]
+  },
+  {
+   "page": 42,
+   "label": "התאמות לסעיפי רווח והפסד:",
+   "kind": "text",
+   "section": "operating",
+   "values": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    408.31,
+    272.99,
+    535.89,
+    284.99
+   ]
+  },
+  {
+   "page": 42,
+   "label": "מסים נדחים, נטו",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    -4933,
+    121,
+    -3663,
+    87,
+    1353
+   ],
+   "bbox": [
+    85.34,
+    298.55,
+    536.04,
+    311.03
+   ]
+  },
+  {
+   "page": 42,
+   "label": "הוצאות (הכנסות) מימון, נטו",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    19893,
+    -3016,
+    10018,
+    5141,
+    -2644
+   ],
+   "bbox": [
+    79.23,
+    311.63,
+    535.88,
+    323.99
+   ]
+  },
+  {
+   "page": 42,
+   "label": "רווח כתוצאה ממימוש פעילות חוץ",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    0,
+    -117,
+    null,
+    -117,
+    0
+   ],
+   "bbox": [
+    107.3,
+    324.59,
+    536.03,
+    337.07
+   ]
+  },
+  {
+   "page": 42,
+   "label": "ירידה (עלייה) בשווי ההוגן של נדל\"ן להשקעה ונדל\"ן להשקעה בהקמה, נטו",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    -4920,
+    -2260,
+    -88,
+    0,
+    -3563
+   ],
+   "bbox": [
+    81.99,
+    338.03,
+    535.96,
+    362.99
+   ]
+  },
+  {
+   "page": 42,
+   "label": "",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    10040,
+    -5272,
+    6267,
+    5111,
+    -4854
+   ],
+   "bbox": [
+    79.23,
+    377.27,
+    334.75,
+    389.75
+   ]
+  },
+  {
+   "page": 42,
+   "label": "שינויים בסעיפי נכסים והתחייבויות:",
+   "kind": "text",
+   "section": "operating",
+   "values": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    379.99,
+    391.55,
+    535.87,
+    403.55
+   ]
+  },
+  {
+   "page": 42,
+   "label": "ירידה בלקוחות ובחייבים ויתרות חובה",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    -71,
+    -3,
+    324,
+    -112,
+    71
+   ],
+   "bbox": [
+    97.94,
+    417.13,
+    535.86,
+    429.49
+   ]
+  },
+  {
+   "page": 42,
+   "label": "ירידה במוסדות",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    34,
+    21,
+    3,
+    33,
+    0
+   ],
+   "bbox": [
+    104.54,
+    430.09,
+    535.97,
+    442.57
+   ]
+  },
+  {
+   "page": 42,
+   "label": "ירידה (עלייה) במלאי בניינים למכירה",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    0,
+    230,
+    0,
+    -140,
+    233
+   ],
+   "bbox": [
+    92.9,
+    443.05,
+    535.88,
+    455.53
+   ]
+  },
+  {
+   "page": 42,
+   "label": "עלייה (ירידה) בהתחייבויות לספקים ולנותני שירותים",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    663,
+    -63,
+    196,
+    -145,
+    -46
+   ],
+   "bbox": [
+    94.59,
+    456.49,
+    535.95,
+    481.57
+   ]
+  },
+  {
+   "page": 42,
+   "label": "עלייה (ירידה) בזכאים ויתרות זכות והתחייבויות אחרות לזמן ארוך ולזמן קצר",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    2430,
+    -2559,
+    1483,
+    -1494,
+    -4180
+   ],
+   "bbox": [
+    79.23,
+    482.53,
+    535.96,
+    507.49
+   ]
+  },
+  {
+   "page": 42,
+   "label": "מזומנים ששולמו והתקבלו במהלך התקופה",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    3056,
+    -2374,
+    2006,
+    -1858,
+    -3922
+   ],
+   "bbox": [
+    79.23,
+    521.89,
+    535.88,
+    548.05
+   ]
+  },
+  {
+   "page": 42,
+   "label": "עבור:",
+   "kind": "text",
+   "section": "operating",
+   "values": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    503.5,
+    549.01,
+    527.48,
+    561.01
+   ]
+  },
+  {
+   "page": 42,
+   "label": "ריבית ששולמה",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    107.3,
+    574.57,
+    535.98,
+    587.08
+   ]
+  },
+  {
+   "page": 42,
+   "label": "ריבית שהתקבלה",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    336,
+    519,
+    118,
+    295,
+    619
+   ],
+   "bbox": [
+    92.9,
+    587.68,
+    535.98,
+    600.04
+   ]
+  },
+  {
+   "page": 42,
+   "label": "מסים ששולמו",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    -1,
+    -1,
+    0,
+    0,
+    -1
+   ],
+   "bbox": [
+    99.63,
+    600.64,
+    536.01,
+    613.12
+   ]
+  },
+  {
+   "page": 42,
+   "label": "",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    335,
+    518,
+    118,
+    295,
+    618
+   ],
+   "bbox": [
+    95.66,
+    627.4,
+    334.81,
+    639.76
+   ]
+  },
+  {
+   "page": 42,
+   "label": "מזומנים נטו שנבעו מפעילות (ששימשו לפעילות) שוטפת",
+   "kind": "section_total",
+   "section": "operating",
+   "values": [
+    -3734,
+    -2197,
+    -628,
+    629,
+    -5241
+   ],
+   "bbox": [
+    81.99,
+    654.52,
+    536.04,
+    679.6
+   ]
+  },
+  {
+   "page": 42,
+   "label": "הבאורים המצורפים מהווים חלק בלתי נפרד מהדוחות .",
+   "kind": "text",
+   "section": "operating",
+   "values": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    191.45,
+    706.24,
+    538.63,
+    718.24
+   ]
+  },
+  {
+   "page": 43,
+   "label": "תזרימי מזומנים מפעילות השקעה",
+   "kind": "heading",
+   "section": "investing",
+   "values": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    391.51,
+    181.28,
+    535.89,
+    193.28
+   ]
+  },
+  {
+   "page": 43,
+   "label": "עלייה במזומנים מוגבלים",
+   "kind": "line",
+   "section": "investing",
+   "values": [
+    -9747,
+    -672,
+    -11873,
+    -1082,
+    0
+   ],
+   "bbox": [
+    104.54,
+    206.84,
+    535.97,
+    219.2
+   ]
+  },
+  {
+   "page": 43,
+   "label": "הפקדה אצל נאמן",
+   "kind": "line",
+   "section": "investing",
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    -88
+   ],
+   "bbox": [
+    94.59,
+    219.8,
+    535.96,
+    232.28
+   ]
+  },
+  {
+   "page": 43,
+   "label": "תקבולים ומקדמות ממכירת נדל\"ן להשקעה",
+   "kind": "line",
+   "section": "investing",
+   "values": [
+    12845,
+    2528,
+    12073,
+    0,
+    5234
+   ],
+   "bbox": [
+    85.34,
+    232.76,
+    535.88,
+    245.24
+   ]
+  },
+  {
+   "page": 43,
+   "label": "מזומנים נטו שנבעו מפעילות (ששימשו לפעילות) השקעה",
+   "kind": "section_total",
+   "section": "investing",
+   "values": [
+    3098,
+    1856,
+    200,
+    -1082,
+    5146
+   ],
+   "bbox": [
+    85.34,
+    260.03,
+    536.03,
+    284.99
+   ]
+  },
+  {
+   "page": 43,
+   "label": "תזרימי מזומנים מפעילות מימון",
+   "kind": "heading",
+   "section": "financing",
+   "values": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    400.63,
+    299.75,
+    535.92,
+    311.75
+   ]
+  },
+  {
+   "page": 43,
+   "label": "פירעון הלוואות מתאגידים בנקאיים ואחרים",
+   "kind": "line",
+   "section": "financing",
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    107.3,
+    325.31,
+    535.88,
+    337.79
+   ]
+  },
+  {
+   "page": 43,
+   "label": "מזומנים נטו ששימשו לפעילות מימון",
+   "kind": "section_total",
+   "section": "financing",
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "bbox": [
+    107.3,
+    352.07,
+    535.95,
+    364.55
+   ]
+  },
+  {
+   "page": 43,
+   "label": "הפרשי שער בגין יתרות מזומנים ושווי מזומנים",
+   "kind": "line",
+   "section": "post",
+   "values": [
+    762,
+    266,
+    451,
+    48,
+    -7
+   ],
+   "bbox": [
+    96.87,
+    379.31,
+    535.81,
+    404.27
+   ]
+  },
+  {
+   "page": 43,
+   "label": "עלייה (ירידה) במזומנים ושווי מזומנים",
+   "kind": "line",
+   "section": "post",
+   "values": [
+    126,
+    -75,
+    23,
+    -405,
+    -102
+   ],
+   "bbox": [
+    89.67,
+    418.57,
+    535.96,
+    431.05
+   ]
+  },
+  {
+   "page": 43,
+   "label": "יתרת מזומנים ושווי מזומנים לתחילת התקופה",
+   "kind": "line",
+   "section": "post",
+   "values": [
+    45,
+    147,
+    148,
+    477,
+    147
+   ],
+   "bbox": [
+    92.9,
+    445.09,
+    535.86,
+    470.05
+   ]
+  },
+  {
+   "page": 43,
+   "label": "יתרת מזומנים ושווי מזומנים לסוף התקופה",
+   "kind": "line",
+   "section": "post",
+   "values": [
+    171,
+    72,
+    171,
+    72,
+    45
+   ],
+   "bbox": [
+    97.94,
+    484.33,
+    535.8,
+    496.81
+   ]
+  },
+  {
+   "page": 43,
+   "label": "פעילות מהותית שלא במזומן",
+   "kind": "heading",
+   "section": "noncash",
+   "values": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    411.91,
+    513.01,
+    535.93,
+    525.01
+   ]
+  },
+  {
+   "page": 43,
+   "label": "המרת אגרות חוב במניות",
+   "kind": "line",
+   "section": "noncash",
+   "values": [
+    103,
+    2610,
+    0,
+    0,
+    3626
+   ],
+   "bbox": [
+    85.34,
+    538.57,
+    535.91,
+    551.05
+   ]
+  },
+  {
+   "page": 43,
+   "label": "",
+   "kind": "line",
+   "section": "noncash",
+   "values": [
+    103,
+    2610,
+    0,
+    0,
+    3626
+   ],
+   "bbox": [
+    85.34,
+    565.33,
+    334.81,
+    577.81
+   ]
+  },
+  {
+   "page": 43,
+   "label": "הבאורים המצורפים מהווים חלק בלתי נפרד מהדוחות .",
+   "kind": "text",
+   "section": "noncash",
+   "values": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    191.45,
+    632.44,
+    538.63,
+    644.44
+   ]
+  }
+ ],
+ "log": [
+  "statement blocks: [2] cons=True solo=False board=False notes=False op=False inv=False finH=0 finT=0 cashEnd=False num=8 complete=False strong=False score=1.4; [4] cons=True solo=False board=False notes=False op=False inv=False finH=0 finT=0 cashEnd=False num=10 complete=False strong=False score=1.5; [11, 12] cons=True solo=False board=False notes=False op=False inv=True finH=1 finT=0 cashEnd=False num=23 complete=True strong=False score=6.2; [14] cons=True solo=False board=False notes=False op=True inv=False finH=0 finT=0 cashEnd=False num=16 complete=False strong=False score=3.8; [42, 43] cons=True solo=False board=False notes=False op=True inv=True finH=1 finT=1 cashEnd=True num=29 complete=True strong=True score=19.4; [61, 62] cons=True solo=False board=False notes=True op=True inv=True finH=1 finT=1 cashEnd=False num=29 complete=True strong=True score=13.4; [65, 66] cons=True solo=False board=False notes=True op=True inv=True finH=2 finT=0 cashEnd=False num=25 complete=True strong=True score=10.2; [78, 79] cons=True solo=True board=False notes=False op=True inv=True finH=0 finT=0 cashEnd=True num=18 complete=False strong=False score=13.9; [106] cons=False solo=False board=False notes=False op=False inv=False finH=0 finT=0 cashEnd=False num=7 complete=False strong=False score=3.4"
+ ]
+}

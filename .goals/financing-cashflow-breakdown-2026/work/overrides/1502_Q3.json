@@ -1,0 +1,103 @@
+{
+ "cf_pages": [
+  42,
+  43
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "ל-9 החודשים שהסתיימו ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 9,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c2": {
+   "header_text": "ל-9 החודשים שהסתיימו ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 9,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c3": {
+   "header_text": "ל-3 החודשים שהסתיימו ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 3,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c4": {
+   "header_text": "ל-3 החודשים שהסתיימו ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 3,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c5": {
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025 מבוקר",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": "מבוקר"
+  }
+ },
+ "line_notes": {
+  "1": "כמו בדוח Q2 2026 (עמ׳ 40, שורה 1 בגיליון המיפוי): פירעון הלוואות מתאגידים בנקאיים ואחרים (ללא ציון תקופה); '-' בכל העמודות – אין תנועה. סעיף 7 לפי טבע השורה (פירעון הלוואות; במאזן אין אשראי לזמן קצר); אין השפעה על הסכומים"
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [
+   78,
+   79
+  ],
+  "board": []
+ },
+ "outside": [
+  {
+   "info": "interest",
+   "section": "פעילות שוטפת",
+   "page": 42,
+   "text": "ריבית ששולמה",
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "raw": [
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "bbox": [
+    107.3,
+    574.57,
+    535.98,
+    587.08
+   ]
+  }
+ ],
+ "report_notes": [
+  "החברה מציגה במפורש את שורת הפירעון, סך המימון ושורת הריבית בפעילות השוטפת במקפים. אין תזרימי מימון בעמודות המוצגות."
+ ],
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   42,
+   43
+  ],
+  "text_layer": "usable",
+  "source_sha256": "857656290c8328bb23e420765f88b62fe5e7507650b705322a79a9437e51074b",
+  "review_sha256": "39ebc0beb9935cd7b51eda6d1012d85dcf3ca1ae902b93492e32b69f51562fb7",
+  "images_sha256": [
+   "1bdbb5898cbc17936fed65fc515ba7a5bccdeb5fea0adfac699483d9c8e85f58",
+   "9ee25e3ec0508a2ef959dbeb10654119304b96cd69ad68dbe3dff56dccc69af0",
+   "1bbadc082e4fe3c432819c93f07906c5dc35ea713e6a53a662f1923987cabf97",
+   "89047653a4b0b73d810d799fac5c6d1293ddc126e3cbb4105d5e21aaf12f1165"
+  ],
+  "panels": [
+   "a09",
+   "b05"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ }
+}

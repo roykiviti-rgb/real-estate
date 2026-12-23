@@ -1,0 +1,116 @@
+{
+ "cf_pages": [
+  37,
+  38
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "לתקופה של תשעה חודשים שנסתיימה ביום 30 בספטמבר 2026 (בלתי מבוקר)",
+   "months": 9,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c2": {
+   "header_text": "לתקופה של תשעה חודשים שנסתיימה ביום 30 בספטמבר 2025 (בלתי מבוקר)",
+   "months": 9,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c3": {
+   "header_text": "לתקופה של שלושה חודשים שנסתיימה ביום 30 בספטמבר 2026 (בלתי מבוקר)",
+   "months": 3,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c4": {
+   "header_text": "לתקופה של שלושה חודשים שנסתיימה ביום 30 בספטמבר 2025 (בלתי מבוקר)",
+   "months": 3,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c5": {
+   "header_text": "לשנה שנסתיימה ביום 31 בדצמבר 2025 (מבוקר)",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": "מבוקר"
+  }
+ },
+ "line_notes": {
+  "1": "שורת אשראי נטו ללא ציון תקופה – סעיף 5.",
+  "2": "חכירה ללא פיצול לקרן וריבית בשורת התזרים – סעיף 10.",
+  "3": "דיבידנד לבעלי מניות החברה (האם), מוצג בפעילות מימון",
+  "4": "רכישת מניות החברה.",
+  "5": "תמורה ממימוש אופציות (לעובדים/כתבי אופציה) – סעיף 2",
+  "6": "תקבול מהנפקת אגרות חוב.",
+  "7": "פירעון אגרות חוב"
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [
+   49,
+   50
+  ],
+  "board": []
+ },
+ "zoom_blank_cells": true,
+ "outside": [
+  {
+   "info": "interest",
+   "section": "פעילות שוטפת",
+   "page": 37,
+   "text": "ריבית ששולמה",
+   "values": [
+    -42442,
+    -32176,
+    -17293,
+    -12078,
+    -43106
+   ],
+   "raw": [
+    "(42,442)",
+    "(32,176)",
+    "(17,293)",
+    "(12,078)",
+    "(43,106)"
+   ],
+   "bbox": [
+    88.8,
+    295.12,
+    538.7,
+    307.73
+   ]
+  }
+ ],
+ "context_sections": {
+  "37": [
+   "פעילות שוטפת",
+   "פעילות השקעה"
+  ],
+  "38": [
+   "נספח להתאמות לפעילות שוטפת ופעילויות שאינן במזומן"
+  ]
+ },
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   37,
+   38
+  ],
+  "text_layer": "usable",
+  "source_sha256": "c499f6eba4179a3f84c5a2470c7a94ad9eccfcd3e7b4c1fd3eca980d35fd5580",
+  "review_sha256": "97d660ce13598a1752d58ea3c8de5ca7d76f5f85fa4a02796e4aa1bdd19c48cf",
+  "images_sha256": [
+   "04a2fc308395a44f3f7a6aa15069fbc965ae733df76007653325d2dd3d7e0bfe",
+   "5613cf60fab866038371858f4134dbd74e213d25b1f1f5c028966d798bff2de2",
+   "850dba1322eb90d8e1fe2cdc032fa44b443fa5c4662ddb0f95ecaaf204497116",
+   "454835d35e489b61ec3ff7cdb0129897c8286bc406c9749d9abfb94c7ea70336"
+  ],
+  "panels": [
+   "a03",
+   "b02"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ }
+}

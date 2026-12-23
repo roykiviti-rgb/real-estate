@@ -1,0 +1,78 @@
+{
+ "cf_pages": [
+  42,
+  43
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "ל-9 החודשים שהסתיימו ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 9,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c2": {
+   "header_text": "ל-9 החודשים שהסתיימו ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 9,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c3": {
+   "header_text": "ל-3 החודשים שהסתיימו ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 3,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c4": {
+   "header_text": "ל-3 החודשים שהסתיימו ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 3,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c5": {
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025 מבוקר",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": "מבוקר"
+  }
+ },
+ "line_notes": {
+  "1": "שורת אשראי נטו ללא ציון תקופה – סעיף 5.",
+  "2": "הנפקת אגרות חוב, נטו (מהוצאות הנפקה) – סעיף 3",
+  "3": "דיבידנד ששולם לבעלי מניות החברה – סעיף 11",
+  "4": "חכירה ללא פיצול לקרן וריבית בשורת התזרים – סעיף 10.",
+  "5": "ריבית ששולמה מוצגת בדוח בפעילות מימון – סעיף 13."
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [],
+  "board": []
+ },
+ "column_notes": {
+  "c1": "בדוח Q2 דווח על דיבידנד בסך (500); בדוח זה מקף בתשעה חודשים וברבעון 2026. ההפרש 500 בסך המימון נשמר.",
+  "c2": "עמ׳ 42: „הוצג מחדש” ליד תוויות שתי שורות המלאי בפעילות השוטפת, ללא שיוך לתא מסוים. אין סימון בכותרת או במימון בעמ׳ 43.",
+  "c4": "עמ׳ 42: „הוצג מחדש” ליד תוויות שתי שורות המלאי בפעילות השוטפת, ללא שיוך לתא מסוים. אין סימון בכותרת או במימון בעמ׳ 43.",
+  "c5": "עמ׳ 42: „הוצג מחדש” ליד תוויות שתי שורות המלאי בפעילות השוטפת, ללא שיוך לתא מסוים. אין סימון בכותרת או במימון בעמ׳ 43."
+ },
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   42,
+   43
+  ],
+  "text_layer": "usable",
+  "source_sha256": "b9ccdb7810474325b9189c37f066c868e52aedcd81131243ae531b95d9706f59",
+  "review_sha256": "c3ac47cf66a8d88b0231c0d66a56b8ae77307c336a5aee2c26d232bbbbf61720",
+  "images_sha256": [
+   "aa17dbfbce58d74421fc12a0443d87e3ee1facae332041952265ec6d1dde3608",
+   "6a5e9e435410c52b26c8620e7e99cbc6fcea2b07bac5e8888a99005be143a12f",
+   "578396657aeb92fd856f5aba3b623ba602755913a74334aac9694b512aad62b5"
+  ],
+  "panels": [
+   "a18",
+   "b09"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ }
+}

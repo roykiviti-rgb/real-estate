@@ -1,0 +1,86 @@
+{
+ "cf_pages": [
+  64,
+  65
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "לתשעה חודשים שהסתיימו ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 9,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c2": {
+   "header_text": "לתשעה חודשים שהסתיימו ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 9,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c3": {
+   "header_text": "לשלושה חודשים שהסתיימו ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 3,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c4": {
+   "header_text": "לשלושה חודשים שהסתיימו ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 3,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c5": {
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": ""
+  }
+ },
+ "line_notes": {
+  "1": "תמורת הנפקת אגרות חוב נטו מהוצאות ההנפקה, כפי שמוצג בדוח – סעיף 3",
+  "2": "ריבית ששולמה מוצגת בדוח בפעילות מימון – סעיף 13.",
+  "3": "פירעון אגרות חוב",
+  "4": "הלוואות לזמן ארוך, מכל סוגי המלווים – סעיף 4.",
+  "5": "הלוואת בעלים מהחברה האם מוצגת כלא שוטפת בעמ׳ 56 (428,775) – סעיף 4.",
+  "6": "אשראי לזמן קצר – סעיף 5. שורות ברוטו מסוכמות יחד ככל שמוצגות בנפרד."
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [
+   83,
+   84
+  ],
+  "board": []
+ },
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   64,
+   65
+  ],
+  "text_layer": "usable",
+  "source_sha256": "4a71857718f819bc8a878cdf31a283321293c9c6237af3103dd6b6b4a8750bba",
+  "review_sha256": "ba4aa550f856bae79cba86d51ef00a09b32ad61a0c64144bc83b6433ac54194f",
+  "images_sha256": [
+   "1e673f91881f3ba2d65e52323821c758134e30eae0fbd55e4fd4392b3be566d7",
+   "fbc74338d31a6548e1b8cb0013c8cb07608538756d81fba99d003b6af0324794",
+   "e27a3add0921fa29e20269fbe569a58bf1a54a0c0a6b64fe608ffd03b1744f45"
+  ],
+  "panels": [
+   "a06",
+   "b03"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ },
+ "context_sections": {
+  "64": [
+   "פעילות שוטפת",
+   "פעילות השקעה"
+  ],
+  "65": [
+   "נספח א׳ – התאמות לפעילות שוטפת",
+   "נספח ב׳ – רכישת חברות בנות שאוחדו לראשונה"
+  ]
+ }
+}

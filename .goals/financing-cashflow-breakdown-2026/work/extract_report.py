@@ -2,12 +2,12 @@
 """Extract the consolidated cash-flow statement's financing section from one quarterly report.
 
 Usage (from any directory):
-  python extract_report.py <issuer> <Q1|Q2> [--pages 55,56,57]
+  python extract_report.py <issuer> <Q1|Q2|Q3> [--pages 55,56,57]
 
 The source PDF is taken from work/roles.json (data source of <issuer>_<Q>); an override file may set
 "source_file" and "cf_pages" (see PIPELINE.md) – they are honoured here too.
 Writes  work/data/<issuer>_<Q>.auto.json   (machine extraction, NOT verified)
-and     %TEMP%/fcf_run/<issuer>/review_<issuer>_<Q>.txt   (human-readable review text).
+and     .scratch/fcf_run/<issuer>/review_<issuer>_<Q>.txt in the update.
 Exit code 0 = extracted (possibly with flags), 2 = extraction failed (an .auto.json with "error" is
 still written so that the failure is visible to triage / finalize).
 Source PDFs are opened read-only.
@@ -80,7 +80,7 @@ def run(issuer, q, pages=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("issuer")
-    ap.add_argument("q", choices=["Q1", "Q2"])
+    ap.add_argument("q", choices=L.QUARTERS)
     ap.add_argument("--pages")
     a = ap.parse_args()
     pages = [int(x) for x in a.pages.split(",")] if a.pages else None

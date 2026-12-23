@@ -1,0 +1,90 @@
+{
+ "cf_pages": [
+  49,
+  50
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2026 (בלתי מבוקר)",
+   "months": 9,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c2": {
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2025 * (בלתי מבוקר)",
+   "months": 9,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר",
+   "restated": true
+  },
+  "c3": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2026 (בלתי מבוקר)",
+   "months": 3,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c4": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2025 * (בלתי מבוקר)",
+   "months": 3,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר",
+   "restated": true
+  },
+  "c5": {
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025 (מבוקר)",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": "מבוקר"
+  }
+ },
+ "line_notes": {
+  "1": "שורת אשראי בנקאי נטו ללא ציון תקופה – סעיף 5, בהתאם להצגת התזרים ולדוחות הקודמים.",
+  "2": "חכירה ללא פיצול לקרן וריבית בשורת התזרים – סעיף 10.",
+  "3": "עמלות בנקאיות וריבית ששולמה, ללא הפרדה, בסעיף 13.",
+  "4": "פירעון קרן אגרות חוב – סעיף 8"
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [
+   65,
+   66
+  ],
+  "board": []
+ },
+ "column_notes": {
+  "c2": "הכותרת בעמ׳ 49 מסומנת 2025* – הוצג מחדש, ראו ביאור 2(ד).",
+  "c4": "הכותרת בעמ׳ 49 מסומנת 2025* – הוצג מחדש, ראו ביאור 2(ד)."
+ },
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   49,
+   50
+  ],
+  "text_layer": "usable",
+  "source_sha256": "2a7855e45aad31e7d053afbd2a49393cc13bd71820e61875f7fcb3cbe654acd7",
+  "review_sha256": "4319298ced35deaca0d8de69889ecef3bf8ce1bb9f273f950d53dadea314cdbe",
+  "images_sha256": [
+   "c76293e7be8a72094413d1b5d16119466336b01dcacb1e7bb81c91e265819890",
+   "e3b1d07cdc7d239b1eba6ccb252a109d1d9056e683d5f2a804f96412e998a23a",
+   "08eb8bd6175462b67d889be6abd966d5e40af6ba8f856f135b596bc9def3b200"
+  ],
+  "panels": [
+   "a17",
+   "b09"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ },
+ "context_sections": {
+  "49": [
+   "פעילות שוטפת",
+   "פעילות השקעה"
+  ],
+  "50": [
+   "נספח א׳ – התאמות לפעילות שוטפת",
+   "נספח ב׳ – פעילות מהותית שאינה במזומן"
+  ]
+ }
+}

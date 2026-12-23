@@ -58,6 +58,26 @@ def sha256(path):
     return h.hexdigest()
 
 
+def reviewed_image_header(d, src, page_num):
+    """Image-only or outlined lettering must match the actually reviewed 220-DPI pixels.
+
+    This path never accepts a merely empty text layer or a free-form verification flag.
+    For machine-readable documents the normal period/unit checks remain mandatory.
+    """
+    import fcf_render as R
+    if d["mode"] != "manual" or src[page_num - 1].get_text().strip():
+        return False
+    review = d.get("verified") or {}
+    if page_num not in review.get("pages_viewed", []):
+        return False
+    expected = review.get("header_rgb_sha256", {}).get(str(page_num))
+    if not expected or not review.get("source_sha256") or review["source_sha256"] != sha256(src.name):
+        return False
+    header = pymupdf.Rect(d["geometry"][str(page_num)]["hdr_box"])
+    image = R.render(src[page_num - 1], header, R.DPI_ZOOM)
+    return hashlib.sha256(image.tobytes()).hexdigest() == expected
+
+
 def company_checks(issuer, folder, reps):
     tag = f"[{issuer}]"
     xlsx = os.path.join(L.WORKSPACE, folder, BC.xlsx_name(issuer))
@@ -112,7 +132,11 @@ def company_checks(issuer, folder, reps):
                             f"{'explained source inconsistency' if ex else 'UNEXPLAINED'}"):
                 INFO.append(f"{tag} C1 {cc['label_full']} diff={diff:g} (explained): {ex}")
         f = ws.cell(rows[L.CHECK_LABEL], col).value
-        ok(isinstance(f, str) and f.startswith("=SUM(") or f == 0, f"{tag} AC9 check cell present")
+        col_id = openpyxl.utils.get_column_letter(col)
+        expected_f = (f"=SUM({col_id}{rows[L.ITEM_LABEL[1]]}:{col_id}{rows[L.ITEM_LABEL[6]]})"
+                      f"+SUM({col_id}{rows[L.ITEM_LABEL[7]]}:{col_id}{rows[L.ITEM_LABEL[14]]})"
+                      f"+{col_id}{rows[L.OTHER_LABEL]}-{col_id}{rows[L.TOTAL_LABEL]}")
+        ok(f == expected_f, f"{tag} AC9 check formula {col_id} includes exactly the mapped rows")
         ok(ws.cell(rows[L.INFO_INT_LABEL], col).value == d["info"]["interest"]["values"][k] and
            ws.cell(rows[L.INFO_DIV_LABEL], col).value == d["info"]["dividend"]["values"][k],
            f"{tag} AC7 info rows {cc['label_full']}")
@@ -140,7 +164,7 @@ def company_checks(issuer, folder, reps):
     # sources sheet = baseline PDFs of the folder, roles as in roles.json
     ws3 = wb["מקורות"]
     listed = sorted(ws3.cell(r, 1).value for r in range(4, ws3.max_row + 1) if ws3.cell(r, 1).value)
-    base = sorted(os.path.basename(rel.replace("\\", "/")) for rel in L.baseline_files()
+    base = sorted(os.path.basename(rel.replace("\\", "/")) for rel in L.source_files()
                   if rel.split("\\")[0] == folder)
     ok(listed == base, f"{tag} AC1 מקורות lists exactly the folder's PDFs ({len(listed)})")
     used = [ws3.cell(r, 1).value for r in range(4, ws3.max_row + 1) if ws3.cell(r, 6).value == "כן"]
@@ -169,10 +193,12 @@ def company_checks(issuer, folder, reps):
     for d in reps:
         with pymupdf.open(os.path.join(L.WORKSPACE, folder, d["source_file"])) as src:
             ct = R.crop_texts(d, src)
-        ok(R.has_units(ct["zoom"]) and R.has_periods(ct["zoom"]),
-           f"{tag} AC10 {d['quarter']} zoom header shows periods and units")
-        for p, t in ct["stars"].items():
-            ok(R.has_units(t) and R.has_periods(t), f"{tag} AC10 {d['quarter']} (*) crop p{p} shows periods and units")
+            ok((R.has_units(ct["zoom"]) and R.has_periods(ct["zoom"])) or
+               reviewed_image_header(d, src, d["header_page"]),
+               f"{tag} AC10 {d['quarter']} zoom header shows periods and units")
+            for p, t in ct["stars"].items():
+                ok((R.has_units(t) and R.has_periods(t)) or reviewed_image_header(d, src, p),
+                   f"{tag} AC10 {d['quarter']} (*) crop p{p} shows periods and units")
         # AC7: (*) lines – canonical section, numeric values, bbox
         for o in d.get("outside", []):
             ok(o["section"] in L.STAR_SECTIONS and all(isinstance(v, (int, float)) for v in o["values"])
@@ -211,7 +237,7 @@ def master_checks(data, issuers, pilot):
     ok(not dup, f"AC11 נתונים no duplicate keys {dup[:3]}")
     exp = {}
     for iss in issuers:
-        for q in ("Q1", "Q2"):
+        for q in L.QUARTERS:
             d = data.get(iss, {}).get(q)
             if d:
                 for k, c in enumerate(d["columns"]):
@@ -275,7 +301,7 @@ def master_checks(data, issuers, pilot):
         got_map[key] = r
     exp_map = {}
     for iss in issuers:
-        for q in ("Q1", "Q2"):
+        for q in L.QUARTERS:
             d = data.get(iss, {}).get(q)
             if not d:
                 continue
@@ -338,7 +364,7 @@ def master_checks(data, issuers, pilot):
         ok(False, "T1 column 'תקופה עיקרית' missing in נתונים")
     ws3 = wb["אינדקס קבצים"]
     listed = sorted(ws3.cell(r, 1).value for r in range(2, ws3.max_row + 1))
-    base = L.baseline_files()
+    base = L.source_files()
     exp_files = sorted(rel for rel in base if (not pilot) or rel.split("\\")[0].split(" - ")[0] in issuers)
     ok(listed == exp_files, f"AC1 master file index lists {len(listed)} PDFs (expected {len(exp_files)})")
 
@@ -346,10 +372,13 @@ def master_checks(data, issuers, pilot):
 def integrity(issuers, pilot, scoped=False):
     """Baseline hashes + hygiene. scoped=True (batch use): only the given issuers' own new files are
     required, other new files are tolerated (other batches may be building theirs)."""
-    base = L.baseline_files()
+    base = L.source_files()
     bad = [rel for rel, (size, sha) in base.items()
-           if not os.path.exists(os.path.join(L.WORKSPACE, rel)) or sha256(os.path.join(L.WORKSPACE, rel)) != sha]
-    ok(not bad, f"AC12 baseline files unchanged ({len(base)} files, {len(bad)} changed/missing)")
+           if not os.path.exists(os.path.join(L.WORKSPACE, rel))
+           or os.path.getsize(os.path.join(L.WORKSPACE, rel)) != size
+           or sha256(os.path.join(L.WORKSPACE, rel)) != sha]
+    ok(not bad, f"AC12 source files unchanged ({len(base)} files including {len(L.baseline_files())} original, "
+                f"{len(bad)} changed/missing)")
     expected = set() if scoped else {L.MASTER_NAME}
     folders = {rel.split("\\")[0] for rel in base}
     for f in folders:
@@ -367,6 +396,10 @@ def integrity(issuers, pilot, scoped=False):
             continue
         for fn in files:
             rel = os.path.normpath(os.path.join(rel_root, fn))
+            if rel == ".git":
+                with open(os.path.join(root, fn), "rb") as pointer:
+                    if pointer.read(8) == b"gitdir: ":
+                        continue
             if rel not in base:
                 new.add(rel)
             if fn.startswith("~$") or fn.endswith((".tmp", ".log", ".pyc")):
@@ -393,19 +426,19 @@ def main():
     a = ap.parse_args()
     ok(not L.check_labels_against_goal(), "labels identical to goal.md")
     data = CK.load_all()
-    folders = sorted({rel.split("\\")[0] for rel in L.baseline_files()}, key=lambda f: int(f.split(" - ")[0]))
+    folders = sorted({rel.split("\\")[0] for rel in L.source_files()}, key=lambda f: int(f.split(" - ")[0]))
     issuers = a.issuers or [f.split(" - ")[0] for f in folders]
     for iss in issuers:
         folder = [f for f in folders if f.split(" - ")[0] == iss]
         if not ok(len(folder) == 1 and iss in data, f"[{iss}] has company folder and final data"):
             continue
-        reps = [data[iss][q] for q in ("Q1", "Q2") if q in data[iss]]
+        reps = [data[iss][q] for q in L.QUARTERS if q in data[iss]]
         exp_q = sorted(k.split("_")[1] for k in L.load_roles()["sources"] if k.split("_")[0] == iss)
         ok(sorted(d["quarter"] for d in reps) == exp_q, f"[{iss}] AC3 final data for every report {exp_q}")
         company_checks(iss, folder[0], reps)
     res = CK.run_checks({i: data[i] for i in issuers if i in data})
     expl = CK.explanations()
-    unexpl = [r for r in res if r["status"] == "MISMATCH" and not CK.explain(expl, r)]
+    unexpl = [r for r in res if r["status"] != "OK" and not CK.explain(expl, r)]
     ok(not unexpl, f"AC6/AC8 C1–C3: {CK.summary(res)}; unexplained mismatches={len(unexpl)} "
                    f"{[CK.expl_key(r) for r in unexpl[:5]]}")
     if not a.no_master:

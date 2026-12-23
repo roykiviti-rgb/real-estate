@@ -1,0 +1,72 @@
+{
+ "cf_pages": [
+  30,
+  31
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספט׳ 2026 (בלתי מבוקר)",
+   "months": 9,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c2": {
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספט׳ 2025 (בלתי מבוקר)",
+   "months": 9,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c3": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספט׳ 2026 (בלתי מבוקר)",
+   "months": 3,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c4": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספט׳ 2025 (בלתי מבוקר)",
+   "months": 3,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c5": {
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025 (מבוקר)",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": "מבוקר"
+  }
+ },
+ "line_notes": {
+  "1": "שורה משולבת ללא פיצול בין פירעון הלוואות לחכירות. במאזן בעמ׳ 24 התחייבות בגין חכירה בסך 100,731, ללא הלוואות לזמן ארוך – סעיף 10, בדומה לדוחות הקודמים (חלופה: 7 לרכיב הלוואות לו פוצל).",
+  "2": "דיבידנד לבעלי מניות החברה (האם), מוצג בפעילות מימון",
+  "3": "תמורת הנפקת מניות החברה נטו מהוצאות ההנפקה, כפי שמוצג בדוח",
+  "4": "ריבית ששולמה מוצגת בדוח בפעילות מימון – סעיף 13.",
+  "5": "אשראי לזמן קצר – סעיף 5. שורות ברוטו מסוכמות יחד ככל שמוצגות בנפרד."
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [],
+  "board": []
+ },
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   30,
+   31
+  ],
+  "text_layer": "usable",
+  "source_sha256": "e50771cc37b81be4f92f2ad8d9a19e42444455451dea6193946c8951c764106e",
+  "review_sha256": "4406912619ac77e1223bb406de0cb1beac156594a764bc027e929063daca5ab2",
+  "images_sha256": [
+   "8e03f6926c23b540b59008f67cdb6585e79d5851c6b57f876161ee5d166c0193",
+   "a7dcf5a5dc9205589748064b840479b96edbe719a0e5f7a344504c959bf06870",
+   "75bf9d3ace193f91c840a9278dbd4ef8cae2472e6a5630d0bfcffcea234305c2"
+  ],
+  "panels": [
+   "a07",
+   "b04"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ }
+}

@@ -702,7 +702,7 @@ def infer_missing_periods(parsed, q, flags):
             flags.append(f"עמודה c{k + 1}: שנה לא זוהתה בכותרת – הונח 2025 – לאמת")
             continue
         if p.get("months") and not p.get("end"):
-            qend = {"Q1": "03-31", "Q2": "06-30"}.get(q, "06-30")
+            qend = {"Q1": "03-31", "Q2": "06-30", "Q3": "09-30"}[q]
             nb = [(j, out[j]) for j in (k - 1, k + 1) if 0 <= j < n and out[j].get("end")
                   and out[j].get("months") == p["months"]]
             if nb:
@@ -724,8 +724,8 @@ def infer_missing_periods(parsed, q, flags):
             flags.append(f"עמודה c{k + 1}: תקופה שמסתיימת ב-31.12 ללא ציון אורך – הונחה שנה – לאמת")
             continue
         if not p.get("months") and not p.get("end") and txt_year:
-            mm = {"Q1": 3, "Q2": 6}.get(q, 3)
-            p["months"], p["end"] = mm, f"{txt_year:04d}-{mm:02d}-{30 if mm == 6 else 31}"
+            mm = {"Q1": 3, "Q2": 6, "Q3": 9}[q]
+            p["months"], p["end"] = mm, f"{txt_year:04d}-{mm:02d}-{31 if mm == 3 else 30}"
             flags.append(f"עמודה c{k + 1}: לא זוהו חודשים/תאריך – הונח {mm} חודשים עד {p['end']} – לאמת")
     return out
 
@@ -1092,7 +1092,10 @@ def extract(path, issuer, q, folder, fname, pages=None, fin_pages_force=None):
         if r["kind"] in ("heading", "heading_total") and r["section"] == "financing" and fin_heading is None:
             fin_heading = r
             in_fin = True
-            if r["kind"] == "heading_total":
+            # An isolated dash can float onto the heading (121 Q3). A real
+            # financing total below it always takes precedence over that dash.
+            if r["kind"] == "heading_total" and not any(
+                    t["sec_total"] == "financing" for t in rows_all[idx + 1:]):
                 fin.append(dict(r, kind="section_total"))
                 break
             continue
@@ -1151,7 +1154,7 @@ def extract(path, issuer, q, folder, fname, pages=None, fin_pages_force=None):
     ends = [(c["months"], c["end"]) for c in columns]
     if len(set(ends)) != len(ends):
         flags.append("שתי עמודות עם אותה תקופה – לבדוק את כותרות העמודות")
-    exp_end = "2026-03-31" if q == "Q1" else "2026-06-30"
+    exp_end = {"Q1": "2026-03-31", "Q2": "2026-06-30", "Q3": "2026-09-30"}[q]
     if not any(c["end"] == exp_end for c in columns):
         flags.append(f"אין עמודה שמסתיימת ב-{exp_end}")
     odd = [c["key"] for c in columns if c["end"] and c["end"][5:] not in ("03-31", "06-30", "09-30", "12-31")]

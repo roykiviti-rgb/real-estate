@@ -1,0 +1,562 @@
+{
+ "1738846": {
+  "issuer": 111,
+  "id": 1738846,
+  "formId": "ת930",
+  "publishDate": "2026-05-03T22:33:02.153",
+  "url": "https://maya.tase.co.il/he/reports/1738846",
+  "title": "דוח תקופתי ושנתי לשנת 2025"
+ },
+ "1736421": {
+  "issuer": 584,
+  "id": 1736421,
+  "formId": "ת930",
+  "publishDate": "2026-04-21T06:24:05.937",
+  "url": "https://maya.tase.co.il/he/reports/1736421",
+  "title": "דוח תקופתי ושנתי לשנת 2025 - תיקון תקלות טכניות בוורד"
+ },
+ "1736391": {
+  "issuer": 584,
+  "id": 1736391,
+  "formId": "ת930",
+  "publishDate": "2026-04-20T22:13:06.193",
+  "url": "https://maya.tase.co.il/he/reports/1736391",
+  "title": "דוח תקופתי ושנתי לשנת 2025"
+ },
+ "1756719": {
+  "issuer": 673,
+  "id": 1756719,
+  "formId": "ת012",
+  "publishDate": "2026-07-14T18:03:02.33",
+  "url": "https://maya.tase.co.il/he/reports/1756719",
+  "title": "תשקיף , תשקיף שחרור מחסימה ותשקיף מדף מיום 15.7.26"
+ },
+ "1735753": {
+  "issuer": 1703,
+  "id": 1735753,
+  "formId": "ת930",
+  "publishDate": "2026-04-17T10:18:05.94",
+  "url": "https://maya.tase.co.il/he/reports/1735753",
+  "title": "דוח תקופתי ושנתי לשנת 2025"
+ },
+ "1763911": {
+  "issuer": 2557,
+  "id": 1763911,
+  "formId": "ת121",
+  "publishDate": "2026-08-17T16:51:10.263",
+  "url": "https://maya.tase.co.il/he/reports/1763911",
+  "title": "מועד פרסום דוח רבעון 2 לשנת 2026 ביום 24.8.26, שעת שיחת ועידה : 14:30"
+ },
+ "1767293": {
+  "issuer": 2567,
+  "id": 1767293,
+  "formId": "ת121",
+  "publishDate": "2026-08-30T23:55:59.28",
+  "url": "https://maya.tase.co.il/he/reports/1767293",
+  "title": "מצגת משקיעים- דוחות רבעון 2 2026"
+ },
+ "1771493": {
+  "issuer": 2559,
+  "id": 1771493,
+  "formId": "ת939",
+  "publishDate": "2026-09-17T17:36:03.46",
+  "url": "https://maya.tase.co.il/he/reports/1771493",
+  "title": "הצגה מחדש, דוח תקופתי ושנתי לשנת 2025"
+ },
+ "1766610": {
+  "issuer": 2559,
+  "id": 1766610,
+  "formId": "ת935",
+  "publishDate": "2026-08-27T11:18:00.137",
+  "url": "https://maya.tase.co.il/he/reports/1766610",
+  "title": "תיקון סעיפים בדוחות כספיים ליום 31.12.25 ולרבעון הראשון לשנת 2026,המשך"
+ },
+ "1761576": {
+  "issuer": 200,
+  "id": 1761576,
+  "formId": "ת121",
+  "publishDate": "2026-08-05T11:37:05.587",
+  "url": "https://maya.tase.co.il/he/reports/1761576"
+ },
+ "1736400": {
+  "issuer": 341,
+  "id": 1736400,
+  "formId": "ת930",
+  "publishDate": "2026-04-20T22:52:02.767",
+  "url": "https://maya.tase.co.il/he/reports/1736400",
+  "title": "דוח תקופתי ושנתי לשנת 2025"
+ },
+ "1735883": {
+  "issuer": 341,
+  "id": 1735883,
+  "formId": "ת121",
+  "publishDate": "2026-04-19T14:58:03.587",
+  "url": "https://maya.tase.co.il/he/reports/1735883"
+ },
+ "1762796": {
+  "issuer": 373,
+  "id": 1762796,
+  "formId": "ת012",
+  "publishDate": "2026-08-11T18:13:59.47",
+  "url": "https://maya.tase.co.il/he/reports/1762796",
+  "title": "תשקיף מדף מיום 12.8.26"
+ },
+ "1759021": {
+  "issuer": 373,
+  "id": 1759021,
+  "formId": "ת121",
+  "publishDate": "2026-07-24T09:00:05.337",
+  "url": "https://maya.tase.co.il/he/reports/1759021",
+  "title": "מועד פרסום דוח רבעון 2 לשנת 2026 ושיחת ועידה ביום 28.8.26, שעת השיחה: 10:00"
+ },
+ "1741205": {
+  "issuer": 373,
+  "id": 1741205,
+  "formId": "ת121",
+  "publishDate": "2026-05-14T10:10:04.663",
+  "url": "https://maya.tase.co.il/he/reports/1741205",
+  "title": "מועד פרסום דוח רבעון 1 לשנת 2026 ושיחת ועידה ביום 27.5.26, שעת השיחה: 10:00"
+ },
+ "1733357": {
+  "issuer": 421,
+  "id": 1733357,
+  "formId": "ת930",
+  "publishDate": "2026-04-01T01:41:04.73",
+  "url": "https://maya.tase.co.il/he/reports/1733357",
+  "title": "דוח תקופתי ושנתי לשנת 2025"
+ },
+ "1764154": {
+  "issuer": 425,
+  "id": 1764154,
+  "formId": "ת012",
+  "publishDate": "2026-08-18T14:28:04.523",
+  "url": "https://maya.tase.co.il/he/reports/1764154",
+  "title": "תשקיף מדף"
+ },
+ "1735912": {
+  "issuer": 425,
+  "id": 1735912,
+  "formId": "ת121",
+  "publishDate": "2026-04-19T16:57:04.127",
+  "url": "https://maya.tase.co.il/he/reports/1735912"
+ },
+ "1768228": {
+  "issuer": 434,
+  "id": 1768228,
+  "formId": "ת150",
+  "publishDate": "2026-09-02T09:52:03.027",
+  "url": "https://maya.tase.co.il/he/reports/1768228",
+  "title": "2026 Q2 Financial Report - translated version"
+ },
+ "1765145": {
+  "issuer": 434,
+  "id": 1765145,
+  "formId": "ת121",
+  "publishDate": "2026-08-21T09:00:02.047",
+  "url": "https://maya.tase.co.il/he/reports/1765145",
+  "title": "ב.ס.ר הנדסה ופיתוח פרסמה דוח לרבעון 2 2026 הכולל דוחות כספיים של ורטיקל סיטי (חברת הפרויקט)"
+ },
+ "1749454": {
+  "issuer": 434,
+  "id": 1749454,
+  "formId": "ת150",
+  "publishDate": "2026-06-16T09:51:03.53",
+  "url": "https://maya.tase.co.il/he/reports/1749454",
+  "title": "2026 Q1 Financial Report - translated version [The Hebrew 2026 Q1 report was published on 28 May 2026]"
+ },
+ "1742106": {
+  "issuer": 434,
+  "id": 1742106,
+  "formId": "ת121",
+  "publishDate": "2026-05-19T09:53:08.357",
+  "url": "https://maya.tase.co.il/he/reports/1742106",
+  "title": "דוחות כספיים של ורטיקל סיטי (חב' פרויקט) צורפו לדוח לרבעון הראשון לשנת 2026 שפירסמה ב.ס.ר הנדסה ופיתוח"
+ },
+ "1744219": {
+  "issuer": 473,
+  "id": 1744219,
+  "formId": "ת121",
+  "publishDate": "2026-05-27T16:16:05.89",
+  "url": "https://maya.tase.co.il/he/reports/1744219",
+  "title": "דוחות כספיים לרבעון ראשון לשנת 2026 של דוראד אנרגיה (חב' כלולה )"
+ },
+ "1740269": {
+  "issuer": 473,
+  "id": 1740269,
+  "formId": "ת121",
+  "publishDate": "2026-05-10T15:53:03.207",
+  "url": "https://maya.tase.co.il/he/reports/1740269",
+  "title": "מצגת לשוק ההון דוח רבעון (4) 2025"
+ },
+ "1735436": {
+  "issuer": 531,
+  "id": 1735436,
+  "formId": "ת121",
+  "publishDate": "2026-04-16T11:21:04.01",
+  "url": "https://maya.tase.co.il/he/reports/1735436",
+  "title": "מצגת משקיעים - מבוססת דוחות כספיים ליום 31 בדצמבר 2025"
+ },
+ "1762953": {
+  "issuer": 539,
+  "id": 1762953,
+  "formId": "ת121",
+  "publishDate": "2026-08-12T12:29:02.127",
+  "url": "https://maya.tase.co.il/he/reports/1762953",
+  "title": "מועד פרסום דוח רבעון 2 לשנת 2026 ביום 24.8.26, שיחת ועידה ביום 2.9.26 בשעה 10:00"
+ },
+ "1742187": {
+  "issuer": 539,
+  "id": 1742187,
+  "formId": "ת012",
+  "publishDate": "2026-05-19T13:46:01.817",
+  "url": "https://maya.tase.co.il/he/reports/1742187",
+  "title": "תשקיף מדף מיום 20.5.26"
+ },
+ "1776635": {
+  "issuer": 573,
+  "id": 1776635,
+  "formId": "ת012",
+  "publishDate": "2026-10-18T15:03:01.74",
+  "url": "https://maya.tase.co.il/he/reports/1776635",
+  "title": "תשקיף מדף מיום 19.10.26"
+ },
+ "1753262": {
+  "issuer": 573,
+  "id": 1753262,
+  "formId": "ת121",
+  "publishDate": "2026-07-01T10:04:04.203",
+  "url": "https://maya.tase.co.il/he/reports/1753262"
+ },
+ "1735323": {
+  "issuer": 719,
+  "id": 1735323,
+  "formId": "ת930",
+  "publishDate": "2026-04-15T20:21:03.743",
+  "url": "https://maya.tase.co.il/he/reports/1735323",
+  "title": "דוח תקופתי ושנתי לשנת 2025"
+ },
+ "1749303": {
+  "issuer": 823,
+  "id": 1749303,
+  "formId": "ת121",
+  "publishDate": "2026-06-15T17:08:03.93",
+  "url": "https://maya.tase.co.il/he/reports/1749303"
+ },
+ "1744187": {
+  "issuer": 823,
+  "id": 1744187,
+  "formId": "ת012",
+  "publishDate": "2026-05-27T15:03:06.91",
+  "url": "https://maya.tase.co.il/he/reports/1744187",
+  "title": "תשקיף מדף מיום 27.5.26"
+ },
+ "1734205": {
+  "issuer": 823,
+  "id": 1734205,
+  "formId": "ת930",
+  "publishDate": "2026-04-09T23:53:09.98",
+  "url": "https://maya.tase.co.il/he/reports/1734205",
+  "title": "דוח תקופתי ושנתי לשנת 2025"
+ },
+ "1744100": {
+  "issuer": 1039,
+  "id": 1744100,
+  "formId": "ת012",
+  "publishDate": "2026-05-27T13:02:04.297",
+  "url": "https://maya.tase.co.il/he/reports/1744100",
+  "title": "תשקיף מדף מיום 28.5.26"
+ },
+ "1763595": {
+  "issuer": 1083,
+  "id": 1763595,
+  "formId": "ת012",
+  "publishDate": "2026-08-16T15:15:01.433",
+  "url": "https://maya.tase.co.il/he/reports/1763595",
+  "title": "תשקיף מדף מיום 17.8.26"
+ },
+ "1741601": {
+  "issuer": 1193,
+  "id": 1741601,
+  "formId": "ת121",
+  "publishDate": "2026-05-17T15:56:03.143",
+  "url": "https://maya.tase.co.il/he/reports/1741601",
+  "title": "מועד פרסום הדוח לרבעון ראשון 2026 ביום 28.5.26 ושיחת משקיעים ביום 2.6.26 בשעה 10:00"
+ },
+ "1762542": {
+  "issuer": 1338,
+  "id": 1762542,
+  "formId": "ת121",
+  "publishDate": "2026-08-10T18:14:04.87",
+  "url": "https://maya.tase.co.il/he/reports/1762542",
+  "title": "מועד פרסום דוחות כספיים ל30.6.26 ושיחת ועידה ביום 13.8.26, שעת השיחה: 12:00"
+ },
+ "1766874": {
+  "issuer": 1484,
+  "id": 1766874,
+  "formId": "ת012",
+  "publishDate": "2026-08-27T19:53:02.9",
+  "url": "https://maya.tase.co.il/he/reports/1766874",
+  "title": "תשקיף מדף מיום 28.8.26"
+ },
+ "1735681": {
+  "issuer": 1502,
+  "id": 1735681,
+  "formId": "ת930",
+  "publishDate": "2026-04-16T20:36:04.86",
+  "url": "https://maya.tase.co.il/he/reports/1735681",
+  "title": "דוח תקופתי ושנתי לשנת 2025"
+ },
+ "1764190": {
+  "issuer": 1532,
+  "id": 1764190,
+  "formId": "ת012",
+  "publishDate": "2026-08-18T16:20:03.173",
+  "url": "https://maya.tase.co.il/he/reports/1764190",
+  "title": "תשקיף מדף מיום 19.8.26"
+ },
+ "1759780": {
+  "issuer": 1618,
+  "id": 1759780,
+  "formId": "ת121",
+  "publishDate": "2026-07-28T12:19:02.38",
+  "url": "https://maya.tase.co.il/he/reports/1759780",
+  "title": "שיחת ועידה בק\"ע דוח רבעון השני לשנת 2026 תתקיים ביום 26.8.26, בשעה: 11:00"
+ },
+ "1739316": {
+  "issuer": 1618,
+  "id": 1739316,
+  "formId": "ת121",
+  "publishDate": "2026-05-05T13:49:05.54",
+  "url": "https://maya.tase.co.il/he/reports/1739316",
+  "title": "שיחת ועידה בק\"ע דוח רבעון הראשון לשנת 2026 תתקיים ביום 27.5.26, בשעה: 11:00"
+ },
+ "1734769": {
+  "issuer": 1622,
+  "id": 1734769,
+  "formId": "ת930",
+  "publishDate": "2026-04-13T23:39:03.353",
+  "url": "https://maya.tase.co.il/he/reports/1734769",
+  "title": "דוח תקופתי ושנתי לשנת 2025"
+ },
+ "1752542": {
+  "issuer": 1644,
+  "id": 1752542,
+  "formId": "ת012",
+  "publishDate": "2026-06-29T14:39:03.84",
+  "url": "https://maya.tase.co.il/he/reports/1752542",
+  "title": "תשקיף מדף מיום 30.6.26"
+ },
+ "1775046": {
+  "issuer": 1680,
+  "id": 1775046,
+  "formId": "ת121",
+  "publishDate": "2026-10-11T14:09:01.547",
+  "url": "https://maya.tase.co.il/he/reports/1775046",
+  "title": "דוחות כספיים מאוחדים פרופורמה ליום 30.6.26 - רכישת שליטה בטיבכו החברה לטיפול בקרקעות בע\"מ"
+ },
+ "1743623": {
+  "issuer": 1680,
+  "id": 1743623,
+  "formId": "ת012",
+  "publishDate": "2026-05-26T14:21:02.857",
+  "url": "https://maya.tase.co.il/he/reports/1743623",
+  "title": "תשקיף מדף מיום 27.5.26"
+ },
+ "1736197": {
+  "issuer": 1722,
+  "id": 1736197,
+  "formId": "ת930",
+  "publishDate": "2026-04-20T14:35:02.667",
+  "url": "https://maya.tase.co.il/he/reports/1736197",
+  "title": "דוח תקופתי ושנתי לשנת 2025"
+ },
+ "1764000": {
+  "issuer": 1797,
+  "id": 1764000,
+  "formId": "ת121",
+  "publishDate": "2026-08-18T08:40:11.047",
+  "url": "https://maya.tase.co.il/he/reports/1764000",
+  "title": "מצגת שוק ההון - דוח רבעון שני לשנת 2026"
+ },
+ "1760918": {
+  "issuer": 1797,
+  "id": 1760918,
+  "formId": "ת121",
+  "publishDate": "2026-08-03T08:30:04.24",
+  "url": "https://maya.tase.co.il/he/reports/1760918",
+  "title": "עדכון שעת שיחת הועידה  לסקירת הדוח לרבעון 2 - תתקיים ביום 18.8.26 הבשעה 14:00"
+ },
+ "1758838": {
+  "issuer": 1797,
+  "id": 1758838,
+  "formId": "ת121",
+  "publishDate": "2026-07-22T17:16:02.623",
+  "url": "https://maya.tase.co.il/he/reports/1758838",
+  "title": "מועד צפוי לפרסום דוחות כספיים לרבעון שני לשנת 2026 ביום 18.8.26,שיחה ועידה באותו היום בשעה 10:00"
+ },
+ "1742442": {
+  "issuer": 1797,
+  "id": 1742442,
+  "formId": "ת121",
+  "publishDate": "2026-05-20T08:40:05.603",
+  "url": "https://maya.tase.co.il/he/reports/1742442",
+  "title": "מצגת שוק ההון - דוח רבעון ראשון לשנת 2026"
+ },
+ "1737909": {
+  "issuer": 1797,
+  "id": 1737909,
+  "formId": "ת121",
+  "publishDate": "2026-04-29T11:03:59.853",
+  "url": "https://maya.tase.co.il/he/reports/1737909",
+  "title": "מועד פרסום דוחות כספיים לרבעון 1 לשנת 2026 ביום 20.5.26"
+ },
+ "1734428": {
+  "issuer": 1829,
+  "id": 1734428,
+  "formId": "ת930",
+  "publishDate": "2026-04-12T17:48:03.823",
+  "url": "https://maya.tase.co.il/he/reports/1734428",
+  "title": "דוח תקופתי ושנתי - תיקון דוח"
+ },
+ "1752796": {
+  "issuer": 1905,
+  "id": 1752796,
+  "formId": "ת121",
+  "publishDate": "2026-06-30T10:41:02.873",
+  "url": "https://maya.tase.co.il/he/reports/1752796"
+ },
+ "1742786": {
+  "issuer": 1979,
+  "id": 1742786,
+  "formId": "ת930",
+  "publishDate": "2026-05-20T19:02:02.03",
+  "url": "https://maya.tase.co.il/he/reports/1742786",
+  "title": "דוח תקופתי ושנתי מיום 2025 - מצ\"ב כולל דוח האפקטיביות"
+ },
+ "1734011": {
+  "issuer": 2384,
+  "id": 1734011,
+  "formId": "ת121",
+  "publishDate": "2026-04-09T11:29:02.717",
+  "url": "https://maya.tase.co.il/he/reports/1734011"
+ },
+ "1790145": {
+  "issuer": 2385,
+  "id": 1790145,
+  "formId": "ת950",
+  "publishDate": "2026-12-21T16:55:03.087",
+  "url": "https://maya.tase.co.il/he/reports/1790145",
+  "title": "דוח תקופתי ושנתי לשנת - 2025 - דוח iXBRL"
+ },
+ "1788090": {
+  "issuer": 2385,
+  "id": 1788090,
+  "formId": "ת950",
+  "publishDate": "2026-12-10T13:41:06.787",
+  "url": "https://maya.tase.co.il/he/reports/1788090",
+  "title": "דוח רבעון 3 לשנת 2025 - דוח iXBRL"
+ },
+ "1776024": {
+  "issuer": 2385,
+  "id": 1776024,
+  "formId": "ת121",
+  "publishDate": "2026-10-14T21:41:05.83",
+  "url": "https://maya.tase.co.il/he/reports/1776024",
+  "title": "מצגת לשוק ההון על בסיס דוחות כספיים ליום 30.06.26"
+ },
+ "1735515": {
+  "issuer": 2385,
+  "id": 1735515,
+  "formId": "ת121",
+  "publishDate": "2026-04-16T13:47:05.46",
+  "url": "https://maya.tase.co.il/he/reports/1735515",
+  "title": "מצגת לשוק ההון על בסיס דוחות כספיים ליום 31.12.25"
+ },
+ "1733352": {
+  "issuer": 2385,
+  "id": 1733352,
+  "formId": "ת930",
+  "publishDate": "2026-04-01T00:52:05.963",
+  "url": "https://maya.tase.co.il/he/reports/1733352",
+  "title": "דוח תקופתי ושנתי לשנת 2025"
+ },
+ "1735132": {
+  "issuer": 2389,
+  "id": 1735132,
+  "formId": "ת121",
+  "publishDate": "2026-04-15T12:11:04.057",
+  "url": "https://maya.tase.co.il/he/reports/1735132"
+ },
+ "1756696": {
+  "issuer": 2417,
+  "id": 1756696,
+  "formId": "ת012",
+  "publishDate": "2026-07-14T17:09:07.96",
+  "url": "https://maya.tase.co.il/he/reports/1756696",
+  "title": "תשקיף מדף מיום 15.7.26"
+ },
+ "1769328": {
+  "issuer": 2418,
+  "id": 1769328,
+  "formId": "ת012",
+  "publishDate": "2026-09-08T10:59:59.79",
+  "url": "https://maya.tase.co.il/he/reports/1769328",
+  "title": "תשקיף מדף מיום 9.9.26"
+ },
+ "1783481": {
+  "issuer": 2429,
+  "id": 1783481,
+  "formId": "ת012",
+  "publishDate": "2026-11-24T13:56:03.373",
+  "url": "https://maya.tase.co.il/he/reports/1783481",
+  "title": "תשקיף מדף מיום 25.11.26"
+ },
+ "1770622": {
+  "issuer": 2429,
+  "id": 1770622,
+  "formId": "ת121",
+  "publishDate": "2026-09-15T12:32:03.923",
+  "url": "https://maya.tase.co.il/he/reports/1770622",
+  "title": "מצגת לשוק ההון דוח רבעון 2 לשנת 2026"
+ },
+ "1763372": {
+  "issuer": 2429,
+  "id": 1763372,
+  "formId": "ת121",
+  "publishDate": "2026-08-13T17:51:04.14",
+  "url": "https://maya.tase.co.il/he/reports/1763372",
+  "title": "דוחות כספיים חברה בת-Ronson Development SE לרבעון השני לשנת 2026"
+ },
+ "1741510": {
+  "issuer": 2429,
+  "id": 1741510,
+  "formId": "ת121",
+  "publishDate": "2026-05-16T23:16:05.987",
+  "url": "https://maya.tase.co.il/he/reports/1741510",
+  "title": "דוחות כספיים חברה בת-Ronson Development SE לרבעון הראשון לשנת 2026"
+ },
+ "1755595": {
+  "issuer": 2456,
+  "id": 1755595,
+  "formId": "ת121",
+  "publishDate": "2026-07-09T12:23:03.63",
+  "url": "https://maya.tase.co.il/he/reports/1755595",
+  "title": "מצגת לשוק ההון - על בסיס דוחות כספיים מרץ 2026"
+ },
+ "1737343": {
+  "issuer": 2456,
+  "id": 1737343,
+  "formId": "ת121",
+  "publishDate": "2026-04-27T14:10:05.383",
+  "url": "https://maya.tase.co.il/he/reports/1737343",
+  "title": "מצגת משקיעים- על בסיס דוחות כספיים 2025"
+ },
+ "1736371": {
+  "issuer": 2488,
+  "id": 1736371,
+  "formId": "ת930",
+  "publishDate": "2026-04-20T21:06:04.537",
+  "url": "https://maya.tase.co.il/he/reports/1736371",
+  "title": "דוח תקופתי ושנתי לשנת 2025"
+ }
+}

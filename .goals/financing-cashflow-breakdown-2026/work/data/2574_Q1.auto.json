@@ -1,0 +1,888 @@
+{
+ "issuer": "2574",
+ "company_folder": "2574 - עמים יזמות בע_מ",
+ "company_name": "עמים יזמות בע\"מ",
+ "quarter": "Q1",
+ "report_label": "Q1 2026",
+ "report_id": "1745130",
+ "source_file": "2574_עמים יזמות בע_מ_2026_Q1_1745130.pdf",
+ "page_count": 486,
+ "cf_pages": [
+  431
+ ],
+ "fin_pages": [
+  431
+ ],
+ "header_page": 431,
+ "fin_heading": {
+  "page": 431,
+  "text": "תזרימי מזומנים מפעולות מימון:",
+  "bbox": [
+   445.54,
+   516.67,
+   564.39,
+   526.63
+  ]
+ },
+ "units": {
+  "units_text": "אלפי ש\"ח",
+  "currency": "ש\"ח",
+  "units": "אלפים"
+ },
+ "columns": [
+  {
+   "key": "c1",
+   "header_text": "2026",
+   "months": 3,
+   "end": "2026-03-31",
+   "restated": false,
+   "audit": "",
+   "label": "3 חודשים שהסתיימו ב-31.03.2026"
+  },
+  {
+   "key": "c2",
+   "header_text": "3 חודשים שהסתיימו ביום 31 במרץ 2025 (לא מבוקר) אלפי ש\"ח",
+   "months": 3,
+   "end": "2025-03-31",
+   "restated": false,
+   "audit": "מבוקר",
+   "label": "3 חודשים שהסתיימו ב-31.03.2025"
+  },
+  {
+   "key": "c3",
+   "header_text": "שנה שהסתיימה ביום 31 בדצמבר 2025 (מבוקר)",
+   "months": 12,
+   "end": "2025-12-31",
+   "restated": false,
+   "audit": "מבוקר",
+   "label": "שנה שהסתיימה ב-31.12.2025"
+  }
+ ],
+ "lines": [
+  {
+   "n": 1,
+   "page": 431,
+   "text": "תזרימי מזומנים מפעולות מימון:",
+   "item": "text",
+   "note": "שורת טקסט ללא ערכים",
+   "values": [
+    null,
+    null,
+    null
+   ],
+   "raw": [
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    445.54,
+    516.67,
+    564.39,
+    526.63
+   ],
+   "flags": []
+  },
+  {
+   "n": 2,
+   "page": 431,
+   "text": "קבלת הלוואות מצדדים קשורים",
+   "item": 4,
+   "note": "",
+   "values": [
+    0,
+    17547,
+    13388
+   ],
+   "raw": [
+    "-",
+    "17,547",
+    "13,388"
+   ],
+   "bbox": [
+    129.38,
+    527.52,
+    554.49,
+    538.56
+   ],
+   "flags": []
+  },
+  {
+   "n": 3,
+   "page": 431,
+   "text": "פרעון הלוואות מצדדים קשורים",
+   "item": 7,
+   "note": "",
+   "values": [
+    -20930,
+    0,
+    -5657
+   ],
+   "raw": [
+    "(20,930)",
+    "-",
+    "(5,657)"
+   ],
+   "bbox": [
+    128.78,
+    538.32,
+    554.44,
+    549.36
+   ],
+   "flags": []
+  },
+  {
+   "n": 4,
+   "page": 431,
+   "text": "קבלת הלוואות מבנקים ומוסדות פיננסים",
+   "item": 4,
+   "note": "",
+   "values": [
+    237059,
+    37694,
+    495277
+   ],
+   "raw": [
+    "237,059",
+    "37,694",
+    "495,277"
+   ],
+   "bbox": [
+    124.58,
+    549.12,
+    554.45,
+    560.16
+   ],
+   "flags": []
+  },
+  {
+   "n": 5,
+   "page": 431,
+   "text": "פרעון הלוואות לבנקים ומוסדות פיננסים",
+   "item": 7,
+   "note": "",
+   "values": [
+    -75000,
+    -89984,
+    -144089
+   ],
+   "raw": [
+    "(75,000)",
+    "(89,984)",
+    "(144,089)"
+   ],
+   "bbox": [
+    118.94,
+    559.92,
+    554.44,
+    570.96
+   ],
+   "flags": []
+  },
+  {
+   "n": 6,
+   "page": 431,
+   "text": "ריבית ששולמה",
+   "item": 13,
+   "note": "",
+   "values": [
+    -10615,
+    -14224,
+    -56896
+   ],
+   "raw": [
+    "(10,615)",
+    "(14,224)",
+    "(56,896)"
+   ],
+   "bbox": [
+    123.98,
+    570.72,
+    554.46,
+    581.83
+   ],
+   "flags": []
+  },
+  {
+   "n": 7,
+   "page": 431,
+   "text": "מזומנים נטו שנבעו מפעילות (ששימשו) לפעילות מימון",
+   "item": "total",
+   "note": "",
+   "values": [
+    130514,
+    -48967,
+    302023
+   ],
+   "raw": [
+    "130,514",
+    "(48,967)",
+    "302,023"
+   ],
+   "bbox": [
+    122.06,
+    582.15,
+    554.37,
+    593.62
+   ],
+   "flags": []
+  }
+ ],
+ "outside": [],
+ "page_info": {
+  "431": {
+   "ncol": 3,
+   "layout": "rtl",
+   "spans": [
+    [
+     268.9700012207031,
+     306.5189514160156
+    ],
+    [
+     198.64999389648438,
+     231.27896118164062
+    ],
+    [
+     118.93983459472656,
+     156.5921630859375
+    ]
+   ],
+   "headers": [
+    "2026",
+    "3 חודשים שהסתיימו ביום 31 במרץ 2025 (לא מבוקר) אלפי ש\"ח",
+    "שנה שהסתיימה ביום 31 בדצמבר 2025 (מבוקר)"
+   ],
+   "title_text": "עמים יזמות בע\"מ | תמצית דוח מאוחד על תזרימי המזומנים",
+   "title_y": [
+    72.01936340332031,
+    96.73937225341797
+   ],
+   "header_y": [
+    120.85939025878906,
+    185.29937744140625
+   ],
+   "header_x": [
+    96.38351440429688,
+    370.7976989746094
+   ],
+   "content_x": [
+    96.38351440429688,
+    564.3922119140625
+   ],
+   "printed_page": 6,
+   "first_body_y0": 239.5393829345703,
+   "label_right_limit": 306.5189514160156,
+   "label_right_edge": 564.3922119140625,
+   "pitch": 11.279991149902344,
+   "page_rect": [
+    595.3200073242188,
+    842.0399780273438
+   ]
+  }
+ },
+ "fin_limits": {
+  "431": [
+   505.39,
+   607.23
+  ]
+ },
+ "context_sections": {
+  "431": [
+   "פעילות שוטפת",
+   "פעילות השקעה"
+  ]
+ },
+ "other_cf_pages": {
+  "solo": [],
+  "board": []
+ },
+ "layout": "rtl",
+ "flags": [
+  "לא נמצאה כותרת 'פעילות מימון' – הסעיף נקבע מסוף פעילות ההשקעה ועד הסה\"כ",
+  "עמודה c1: חודשים/תאריך הוסקו מהעמודה הסמוכה – לאמת",
+  "דוחות נוספים בקובץ (סולו/מוחזקות וכד') בעמודים: [390]"
+ ],
+ "all_rows": [
+  {
+   "page": 431,
+   "label": "תזרימי מזומנים מפעילות שוטפת:",
+   "kind": "heading",
+   "section": "operating",
+   "values": [
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    438.82,
+    239.54,
+    564.37,
+    249.5
+   ]
+  },
+  {
+   "page": 431,
+   "label": "רווח (הפסד) לשנה",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    2256,
+    -5496,
+    139219
+   ],
+   "bbox": [
+    122.06,
+    249.34,
+    554.47,
+    260.38
+   ]
+  },
+  {
+   "page": 431,
+   "label": "ההתאמות הנדרשות כדי להציג את המזומנים מפעילות שוטפת:",
+   "kind": "heading",
+   "section": "operating",
+   "values": [
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    323.23,
+    261.17,
+    554.3,
+    271.13
+   ]
+  },
+  {
+   "page": 431,
+   "label": "התאמות לסעיפי רווח או הפסד:",
+   "kind": "text",
+   "section": "operating",
+   "values": [
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    423.67,
+    272.09,
+    540.25,
+    282.05
+   ]
+  },
+  {
+   "page": 431,
+   "label": "פחת והפחתות",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    831,
+    -353,
+    2315
+   ],
+   "bbox": [
+    131.78,
+    281.86,
+    526.17,
+    292.9
+   ]
+  },
+  {
+   "page": 431,
+   "label": "שינוי בשווי הוגן נדל\"ן להשקעה",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    0,
+    0,
+    -200863
+   ],
+   "bbox": [
+    119.06,
+    292.66,
+    526.12,
+    303.7
+   ]
+  },
+  {
+   "page": 431,
+   "label": "הוצאות (הכנסות) מימון, נטו",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    12022,
+    10427,
+    33713
+   ],
+   "bbox": [
+    126.98,
+    303.46,
+    526.19,
+    314.5
+   ]
+  },
+  {
+   "page": 431,
+   "label": "הוצאות מיסים על הכנסה",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    674,
+    -1642,
+    42127
+   ],
+   "bbox": [
+    126.86,
+    314.26,
+    526.19,
+    325.3
+   ]
+  },
+  {
+   "page": 431,
+   "label": "",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    13527,
+    8433,
+    -122708
+   ],
+   "bbox": [
+    119.06,
+    325.54,
+    304.07,
+    336.58
+   ]
+  },
+  {
+   "page": 431,
+   "label": "שינויים בסעיפי רכוש והתחייבויות:",
+   "kind": "text",
+   "section": "operating",
+   "values": [
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    408.67,
+    337.97,
+    540.2,
+    347.93
+   ]
+  },
+  {
+   "page": 431,
+   "label": "שינוי במלאי מקרקעין ומלאי בניינים למכירה",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    -88464,
+    -57900,
+    -270050
+   ],
+   "bbox": [
+    118.94,
+    347.74,
+    526.12,
+    358.78
+   ]
+  },
+  {
+   "page": 431,
+   "label": "שינוי בזכאים וספקים",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    37534,
+    81826,
+    -6917
+   ],
+   "bbox": [
+    128.78,
+    358.54,
+    526.12,
+    369.58
+   ]
+  },
+  {
+   "page": 431,
+   "label": "שינוי בחייבים ויתרות חובה",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    -7405,
+    -22238,
+    -35101
+   ],
+   "bbox": [
+    123.86,
+    369.34,
+    526.12,
+    380.38
+   ]
+  },
+  {
+   "page": 431,
+   "label": "שינוי בנכסים והתחייבויות בגין חוזים",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    -68838,
+    41095,
+    19404
+   ],
+   "bbox": [
+    126.86,
+    380.26,
+    526.12,
+    391.3
+   ]
+  },
+  {
+   "page": 431,
+   "label": "שינוי בהתחייבות לבעלי מקרקעין",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    -13754,
+    -2942,
+    -11103
+   ],
+   "bbox": [
+    123.98,
+    391.06,
+    526.12,
+    402.29
+   ]
+  },
+  {
+   "page": 431,
+   "label": "",
+   "kind": "line",
+   "section": "operating",
+   "values": [
+    -140927,
+    39842,
+    -289931
+   ],
+   "bbox": [
+    119.06,
+    403.3,
+    306.52,
+    414.34
+   ]
+  },
+  {
+   "page": 431,
+   "label": "מזומנים נטו שנבעו (ששימשו) מפעילות שוטפת",
+   "kind": "section_total",
+   "section": "operating",
+   "values": [
+    -125144,
+    42779,
+    -273420
+   ],
+   "bbox": [
+    119.06,
+    414.72,
+    554.36,
+    426.19
+   ]
+  },
+  {
+   "page": 431,
+   "label": "תזרימי מזומנים מפעילות השקעה:",
+   "kind": "heading",
+   "section": "investing",
+   "values": [
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    436.39,
+    437.95,
+    564.35,
+    447.91
+   ]
+  },
+  {
+   "page": 431,
+   "label": "שינוי פיקדונות בחשבונות ליווי",
+   "kind": "line",
+   "section": "investing",
+   "values": [
+    4725,
+    3278,
+    -11316
+   ],
+   "bbox": [
+    123.98,
+    447.72,
+    554.44,
+    458.76
+   ]
+  },
+  {
+   "page": 431,
+   "label": "השקעה בנדל\"ן להשקעה",
+   "kind": "line",
+   "section": "investing",
+   "values": [
+    -1326,
+    0,
+    -5337
+   ],
+   "bbox": [
+    128.78,
+    458.52,
+    554.41,
+    469.56
+   ]
+  },
+  {
+   "page": 431,
+   "label": "תנועה בחייבים אחרים",
+   "kind": "line",
+   "section": "investing",
+   "values": [
+    -2233,
+    0,
+    0
+   ],
+   "bbox": [
+    152.9,
+    469.32,
+    554.45,
+    481.03
+   ]
+  },
+  {
+   "page": 431,
+   "label": "רכישת רכוש קבוע",
+   "kind": "line",
+   "section": "investing",
+   "values": [
+    0,
+    -303,
+    -1544
+   ],
+   "bbox": [
+    128.66,
+    482.52,
+    554.47,
+    493.56
+   ]
+  },
+  {
+   "page": 431,
+   "label": "מזומנים נטו ששימשו לפעילות השקעה",
+   "kind": "section_total",
+   "section": "investing",
+   "values": [
+    1166,
+    2975,
+    -18197
+   ],
+   "bbox": [
+    123.98,
+    493.8,
+    554.37,
+    505.39
+   ]
+  },
+  {
+   "page": 431,
+   "label": "תזרימי מזומנים מפעולות מימון:",
+   "kind": "text",
+   "section": "investing",
+   "values": [
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    445.54,
+    516.67,
+    564.39,
+    526.63
+   ]
+  },
+  {
+   "page": 431,
+   "label": "קבלת הלוואות מצדדים קשורים",
+   "kind": "line",
+   "section": "investing",
+   "values": [
+    0,
+    17547,
+    13388
+   ],
+   "bbox": [
+    129.38,
+    527.52,
+    554.49,
+    538.56
+   ]
+  },
+  {
+   "page": 431,
+   "label": "פרעון הלוואות מצדדים קשורים",
+   "kind": "line",
+   "section": "investing",
+   "values": [
+    -20930,
+    0,
+    -5657
+   ],
+   "bbox": [
+    128.78,
+    538.32,
+    554.44,
+    549.36
+   ]
+  },
+  {
+   "page": 431,
+   "label": "קבלת הלוואות מבנקים ומוסדות פיננסים",
+   "kind": "line",
+   "section": "investing",
+   "values": [
+    237059,
+    37694,
+    495277
+   ],
+   "bbox": [
+    124.58,
+    549.12,
+    554.45,
+    560.16
+   ]
+  },
+  {
+   "page": 431,
+   "label": "פרעון הלוואות לבנקים ומוסדות פיננסים",
+   "kind": "line",
+   "section": "investing",
+   "values": [
+    -75000,
+    -89984,
+    -144089
+   ],
+   "bbox": [
+    118.94,
+    559.92,
+    554.44,
+    570.96
+   ]
+  },
+  {
+   "page": 431,
+   "label": "ריבית ששולמה",
+   "kind": "line",
+   "section": "investing",
+   "values": [
+    -10615,
+    -14224,
+    -56896
+   ],
+   "bbox": [
+    123.98,
+    570.72,
+    554.46,
+    581.83
+   ]
+  },
+  {
+   "page": 431,
+   "label": "מזומנים נטו שנבעו מפעילות (ששימשו) לפעילות מימון",
+   "kind": "section_total",
+   "section": "investing",
+   "values": [
+    130514,
+    -48967,
+    302023
+   ],
+   "bbox": [
+    122.06,
+    582.15,
+    554.37,
+    593.62
+   ]
+  },
+  {
+   "page": 431,
+   "label": "עלייה (ירידה) במזומנים ושווי מזומנים",
+   "kind": "line",
+   "section": "post",
+   "values": [
+    6536,
+    -3213,
+    10404
+   ],
+   "bbox": [
+    126.98,
+    607.23,
+    564.23,
+    618.27
+   ]
+  },
+  {
+   "page": 431,
+   "label": "יתרת מזומנים ושווי מזומנים לתחילת השנה",
+   "kind": "line",
+   "section": "post",
+   "values": [
+    13785,
+    3381,
+    3381
+   ],
+   "bbox": [
+    134.3,
+    618.03,
+    564.22,
+    630.58
+   ]
+  },
+  {
+   "page": 431,
+   "label": "יתרת מזומנים ושווי מזומנים לסוף השנה",
+   "kind": "line",
+   "section": "post",
+   "values": [
+    20321,
+    167,
+    13785
+   ],
+   "bbox": [
+    129.14,
+    630.46,
+    564.24,
+    641.91
+   ]
+  },
+  {
+   "page": 431,
+   "label": "הביאורים המצורפים מהווים חלק בלתי",
+   "kind": "text",
+   "section": "post",
+   "values": [
+    null,
+    null,
+    null
+   ],
+   "bbox": [
+    158.54,
+    746.64,
+    437.38,
+    756.6
+   ]
+  }
+ ],
+ "log": [
+  "statement blocks: [72] cons=False solo=False board=False notes=False op=False inv=False finH=0 finT=0 cashEnd=False num=8 complete=False strong=False score=0.4; [318] cons=False solo=False board=False notes=False op=True inv=False finH=0 finT=0 cashEnd=False num=15 complete=False strong=False score=2.8; [333] cons=False solo=False board=False notes=False op=True inv=False finH=2 finT=0 cashEnd=False num=16 complete=False strong=False score=4.8; [374] cons=False solo=False board=False notes=False op=False inv=False finH=0 finT=0 cashEnd=False num=28 complete=False strong=False score=1.4; [390] cons=True solo=False board=False notes=False op=True inv=True finH=0 finT=1 cashEnd=True num=27 complete=True strong=True score=16.4; [397] cons=True solo=False board=False notes=True op=True inv=True finH=2 finT=0 cashEnd=False num=7 complete=False strong=False score=12.3; [431] cons=True solo=False board=False notes=False op=True inv=True finH=0 finT=1 cashEnd=True num=29 complete=True strong=True score=20.4"
+ ]
+}

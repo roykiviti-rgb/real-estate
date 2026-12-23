@@ -1,0 +1,245 @@
+[
+ {
+  "issuer": 121,
+  "quarter": "Q1",
+  "prior": "1744415",
+  "selected": "1744790",
+  "prior_pages": [
+   46,
+   47,
+   48
+  ],
+  "selected_pages": [
+   46,
+   47,
+   48
+  ],
+  "same_financing_vectors": true,
+  "prior_and_selected_totals": [
+   47796,
+   158465,
+   418346
+  ],
+  "reason": "דוח רבעון 1 - תיקון דוח"
+ },
+ {
+  "issuer": 1484,
+  "quarter": "Q2",
+  "prior": "1767630",
+  "selected": "1767668",
+  "prior_pages": [
+   35,
+   36
+  ],
+  "selected_pages": [
+   35,
+   36
+  ],
+  "same_financing_vectors": true,
+  "prior_and_selected_totals": [
+   32940,
+   21278,
+   37006,
+   28973,
+   63181
+  ],
+  "reason": "דוח רבעון 2/חצי שנתי - תיקון דוח, העלאת הקובץ הנכון"
+ },
+ {
+  "issuer": 1561,
+  "quarter": "Q1",
+  "prior": "1741441",
+  "selected": "1741645",
+  "prior_pages": [
+   22,
+   23
+  ],
+  "selected_pages": [
+   22,
+   23
+  ],
+  "same_financing_vectors": true,
+  "prior_and_selected_totals": [
+   30289,
+   -29577,
+   24158
+  ],
+  "reason": "דוח רבעון 1 - תיקון טעויות סופר"
+ },
+ {
+  "issuer": 1969,
+  "quarter": "Q3",
+  "prior": "1782850",
+  "selected": "1782871",
+  "prior_pages": [
+   39,
+   40
+  ],
+  "selected_pages": [
+   39,
+   40
+  ],
+  "same_financing_vectors": true,
+  "prior_and_selected_totals": [
+   716726,
+   -55830,
+   24122,
+   -4097,
+   -55783
+  ],
+  "reason": "דוח רבעון 3 לשנת 2026- תיקון טעות סופר בסעיף  6 (ד) גילוי מודלי שיווק לדוח הדירקטוריון"
+ },
+ {
+  "issuer": 2464,
+  "quarter": "Q1",
+  "prior": "1745688",
+  "selected": "1746287",
+  "prior_pages": [
+   92,
+   93
+  ],
+  "selected_pages": [
+   92,
+   93
+  ],
+  "same_financing_vectors": true,
+  "prior_and_selected_totals": [
+   11974,
+   56075,
+   177078
+  ],
+  "reason": "דוח רבעון 1 לשנת 2026 - תיקון המלל בכותרת הראשית של הדוח"
+ },
+ {
+  "issuer": 2464,
+  "quarter": "Q3",
+  "prior": "1785717",
+  "selected": "1786073",
+  "prior_pages": [
+   82,
+   83,
+   84
+  ],
+  "selected_pages": [
+   83,
+   84,
+   85
+  ],
+  "same_financing_vectors": true,
+  "prior_and_selected_totals": [
+   38051,
+   52350,
+   16656,
+   -2756,
+   177078
+  ],
+  "reason": "דוח רבעון 3 לשנת 2026- תיקון דוח"
+ },
+ {
+  "issuer": 2474,
+  "quarter": "Q1",
+  "prior": "1744722",
+  "selected": "1745084",
+  "prior_pages": [
+   31,
+   32
+  ],
+  "selected_pages": [
+   31,
+   32
+  ],
+  "same_financing_vectors": true,
+  "prior_and_selected_totals": [
+   -4260,
+   5648,
+   52172
+  ],
+  "reason": "דוח רבעון 1 - תיקון דוח"
+ },
+ {
+  "issuer": 2521,
+  "quarter": "Q3",
+  "prior": "1781300",
+  "selected": "1781538",
+  "prior_pages": [
+   38,
+   39
+  ],
+  "selected_pages": [
+   38,
+   39
+  ],
+  "same_financing_vectors": true,
+  "prior_and_selected_totals": [
+   82643,
+   -50193,
+   79556,
+   15981,
+   -80606
+  ],
+  "reason": "דוח רבעון 3 לשנת 2026- תיקון טעות סופר"
+ },
+ {
+  "issuer": 1969,
+  "quarter": "Q1",
+  "prior": "1744045",
+  "selected": "1749498",
+  "prior_pages": [
+   458,
+   459
+  ],
+  "selected_pages": [
+   454,
+   455
+  ],
+  "same_financing_vectors": true,
+  "prior_and_selected_totals": [
+   783974,
+   -5415,
+   -55783
+  ],
+  "reason": "תיקון תשקיף להשלמה ותשקיף מדף מיום 27.5.26"
+ },
+ {
+  "issuer": 2570,
+  "quarter": "Q1",
+  "prior": "1744706",
+  "selected": "1752266",
+  "prior_pages": [
+   489,
+   490
+  ],
+  "selected_pages": [
+   490,
+   491
+  ],
+  "same_financing_vectors": true,
+  "prior_and_selected_totals": [
+   -1931,
+   2566,
+   59
+  ],
+  "reason": "תיקון תשקיף להשלמה ותשקיף מדף מיום 28.6.26"
+ },
+ {
+  "issuer": 2559,
+  "quarter": "Q1",
+  "prior": "1744960",
+  "selected": "1771495",
+  "prior_pages": [
+   363,
+   364
+  ],
+  "selected_pages": [
+   24,
+   25
+  ],
+  "same_financing_vectors": true,
+  "prior_and_selected_totals": [
+   242118,
+   -23897,
+   19690
+  ],
+  "reason": "הצגה מחדש, דוח רבעון 1 לשנת 2026"
+ }
+]

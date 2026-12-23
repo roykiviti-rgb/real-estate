@@ -1,0 +1,88 @@
+{
+ "cf_pages": [
+  48,
+  49
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 9,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c2": {
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 9,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c3": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 3,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c4": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 3,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c5": {
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025 מבוקר",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": "מבוקר"
+  }
+ },
+ "line_notes": {
+  "1": "דיבידנד לבעלי מניות החברה (האם), מוצג בפעילות מימון",
+  "2": "תקבול מהנפקת אגרות חוב.",
+  "3": "פירעון אגרות חוב",
+  "4": "חכירה ללא פיצול לקרן וריבית בשורת התזרים – סעיף 10.",
+  "5": "תמורה ממימוש אופציות (לעובדים/כתבי אופציה) – סעיף 2",
+  "6": "קבלת הלוואות ברוטו; במאזן עמ׳ 43 אשראי שוטף 189,370 והלוואות לא שוטפות 165,050. אין פיצול בדוח התזרים – סעיף 4.",
+  "7": "פירעון ברוטו מאותם מלווים (עמ׳ 43, יתרות שוטפות ולא שוטפות) – סעיף 7.",
+  "8": "רכישת מניות החברה.",
+  "9": "ריבית ששולמה מוצגת בדוח בפעילות מימון – סעיף 13."
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [
+   60,
+   61
+  ],
+  "board": []
+ },
+ "context_sections": {
+  "48": [
+   "פעילות שוטפת"
+  ],
+  "49": [
+   "פעילות השקעה",
+   "פעילויות שלא במזומן"
+  ]
+ },
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   48,
+   49
+  ],
+  "text_layer": "usable",
+  "source_sha256": "0975746334b731b3365810ff38b4906dffb596c7a502fab97db638cc152bc21f",
+  "review_sha256": "a726ad92321405bd3fd90f9ed58c5c6851a77440fb8cfb5c9e5f0fe95af9f792",
+  "images_sha256": [
+   "ea32014a11cf00d109655005124da959d3c85efa3a3793c6594eb8dbf551d6a8",
+   "e2b4cf0d8677830d0651f7d4e6a34e0494e0eb177ef8d6362cedf9b2d14b192e",
+   "89d3e2fc994f37a7568f1b5c7b4df253b20ad87e4b2e3d6eb69bf02c07c194c8"
+  ],
+  "panels": [
+   "a11",
+   "b06"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ }
+}

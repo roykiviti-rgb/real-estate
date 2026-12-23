@@ -6,7 +6,7 @@
 Usage: python build_company.py <issuer> [--draft] [--no-pdf]
   --draft   allow unverified (auto) reports; the outputs are then marked as drafts ('טיוטה'). Without it,
             every report of the company must carry a verification record (override "verified").
-Writes only the two files of this company (temp files: %TEMP%/fcf_run/<issuer>/, unique per process).
+Writes the two files of this company (temporary files in the update's .scratch).
 """
 import sys
 
@@ -56,7 +56,7 @@ def pdf_name(issuer):
 
 def load_reports(issuer):
     out = []
-    for q in ("Q1", "Q2"):
+    for q in L.QUARTERS:
         p = os.path.join(L.DATA_DIR, f"{issuer}_{q}.json")
         if os.path.exists(p):
             out.append(L.load_json(p))
@@ -70,10 +70,10 @@ def iso_to_date(s):
 
 def file_inventory(folder, reports, roles=None):
     """Rows for the 'מקורות' sheet / master file index for one company folder (source PDFs only,
-    taken from the baseline list so that our own outputs are never listed). roles = roles.json."""
+    taken from the combined source list so that our own outputs are never listed)."""
     rfiles = (roles or {}).get("files", {})
     rows = []
-    base = L.baseline_files()
+    base = L.source_files()
     srcs = sorted(rel for rel in base if rel.split("\\")[0] == folder and rel.lower().endswith(".pdf"))
     for rel in srcs:
         path = os.path.join(L.WORKSPACE, rel)
@@ -99,7 +99,8 @@ def file_inventory(folder, reports, roles=None):
                 extra.append(f"נתונים כספיים נפרדים (תקנה 38ד) – עמ' {L.page_range_text(other['solo'])}")
             if other.get("board"):
                 extra.append(f"סיכום תזרים בדוח הדירקטוריון – עמ' {L.page_range_text(other['board'])}")
-            lead = "דוח רבעוני מלא" if not suf else rinfo.get("note", "דוח רבעוני מלא (צורף כנספח)").rstrip(".")
+            lead = (rinfo.get("note", "דוח רבעוני מלא (צורף כנספח)").rstrip(".")
+                    if suf or rinfo.get("prospectus") or rinfo.get("publisher") else "דוח רבעוני מלא")
             note = (f"{lead}; {L.cf_statement_name(d)} בעמודי PDF {cf}{pr}; פעילות המימון בעמוד {fin}."
                     + (" לא בשימוש (מחוץ להיקף): " + "; ".join(extra) + "." if extra else ""))
         else:
@@ -255,7 +256,8 @@ def build_xlsx(issuer, reports, out_path, roles=None, draft=False):
              f"+{col}{rows_idx['other']}-{col}{rows_idx['total']}")
         set_cell(ws, r, C0 + j, f, Font(name="Arial", italic=True, color="375623"), fmt=NUMFMT,
                  align=Alignment(horizontal="right"), border=BOX)
-    set_cell(ws, r, NOTE_C, "חייב להיות 0 בכל עמודה (נוסחה חיה)", F_SMALL, align=WRAP, border=BOX)
+    set_cell(ws, r, NOTE_C, "נוסחה חיה: 0 למעט פערים במקור המפורטים בגיליון 'חסרים והערות' בקובץ הסיכום.",
+             F_SMALL, align=WRAP, border=BOX)
     ws.conditional_formatting.add(f"{get_column_letter(C0)}{CHK}:{get_column_letter(C0 + ncol - 1)}{CHK}",
                                   CellIsRule(operator="notEqual", formula=["0"], fill=FILL_RED))
     r += 1
@@ -287,8 +289,17 @@ def build_xlsx(issuer, reports, out_path, roles=None, draft=False):
     set_cell(ws, r, 2, "הערות כלליות:", F_BOLD, align=RIGHT)
     r += 1
     general = []
+    prospectus = next((d for d in reports if d.get("quarter") == "Q1" and
+                       (roles or {}).get("files", {}).get(os.path.join(d["company_folder"], d["source_file"]),
+                                                        {}).get("prospectus")), None)
     for d in reports:
         for n in d.get("report_notes", []):
+            if prospectus and d["quarter"] == "Q2" and n.startswith("דוח Q1 2026") and "אינו קיים" in n:
+                # Old report notes remain in the accepted record; no obsolete
+                # claim about the contents of the updated folder in the workbook.
+                n = f"דוח הרבעון הראשון הושלם מתוך תשקיף החברה (דיווח {prospectus['report_id']})."
+                if issuer == "2557":
+                    n += " השומה שצורפה לדוח המחצית אינה מקור לנתוני התזרים."
             general.append(f"דוח {d['report_label']}: {n}")
     general.append("שורות (*) הן לידיעה בלבד ואינן נכללות בסכום הסעיפים ובשורת הבדיקה.")
     general.append("פירוט המיפוי של כל שורה מקורית לסעיף – בגיליון 'מיפוי שורות'; רשימת הקבצים בתיקייה – בגיליון 'מקורות'.")
@@ -301,9 +312,11 @@ def build_xlsx(issuer, reports, out_path, roles=None, draft=False):
     for j in range(ncol):
         ws.column_dimensions[get_column_letter(C0 + j)].width = 24
     ws.column_dimensions[get_column_letter(NOTE_C)].width = 70
-    ws.row_dimensions[HDR].height = 48
+    ws.row_dimensions[HDR].height = 62
+    ws.row_dimensions[HDR + 1].height = 54
     ws.row_dimensions[HDR + 3].height = 54
-    ws.row_dimensions[NOTES_ROW].height = 120
+    longest = max(len(str(ws.cell(NOTES_ROW, j).value or "")) for j in range(C0, NOTE_C))
+    ws.row_dimensions[NOTES_ROW].height = max(120, min(406, 14 * (longest // 21 + 2)))
     ws.freeze_panes = ws.cell(row=HDR + 1, column=C0)
     ws.page_setup.orientation = "landscape"
     ws.page_setup.fitToWidth = 1
@@ -332,7 +345,11 @@ def build_xlsx(issuer, reports, out_path, roles=None, draft=False):
         first = r
         for ln in d["lines"]:
             it = ln["item"]
-            if it == "total":
+            if ln.get("period_specific"):
+                choices = sorted(set(ln["resolved"]))
+                num = "/".join(map(str, choices))
+                lab = " / ".join(L.ITEM_LABEL[i] for i in choices) + " (לפי תקופה, ראו נימוק)"
+            elif it == "total":
                 num, lab = "=", L.TOTAL_LABEL
             elif it == "subtotal":
                 num, lab = "סיכום ביניים", L.SUBTOTAL_TAG

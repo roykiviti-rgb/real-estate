@@ -3,7 +3,7 @@
 (outside .goals), forbidden artefacts (__pycache__, ~$ lock files, .git, temp files).
 
 Usage: python tool_integrity.py [--expect <relpath> ...]
-Writes %TEMP%/fcf_run/_runs/integrity_*/integrity.txt (per invocation) and exits 0 only when everything is clean.
+Writes .scratch/fcf_run/_runs/integrity_*/integrity.txt in the update and exits 0 only when everything is clean.
 """
 import sys
 
@@ -24,7 +24,8 @@ def sha256(path):
 
 def main():
     expect = set(sys.argv[sys.argv.index("--expect") + 1:]) if "--expect" in sys.argv else None
-    base = L.baseline_files()
+    original = L.baseline_files()
+    base = L.source_files()
     out, ok = [], True
     bad = []
     for rel, (size, sha) in base.items():
@@ -33,7 +34,7 @@ def main():
             bad.append(f"MISSING {rel}")
         elif os.path.getsize(p) != size or sha256(p) != sha:
             bad.append(f"CHANGED {rel}")
-    out.append(f"baseline files: {len(base)}; problems: {len(bad)}")
+    out.append(f"baseline files: {len(original)}; additions: {len(base)-len(original)}; problems: {len(bad)}")
     out += bad
     ok &= not bad
     new, forbidden = [], []
@@ -49,6 +50,10 @@ def main():
                 forbidden.append(os.path.join(rel_root, d))
         for f in files:
             rel = os.path.normpath(os.path.join(rel_root, f))
+            if rel == ".git" and os.path.isfile(os.path.join(root, f)):
+                with open(os.path.join(root, f), "rb") as pointer:
+                    if pointer.read(8) == b"gitdir: ":
+                        continue  # this linked worktree's Git pointer only
             if rel not in base:
                 new.append(rel)
             if f.startswith("~$") or f.endswith((".tmp", ".log", ".pyc")):

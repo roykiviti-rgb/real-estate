@@ -702,6 +702,10 @@ def star_crop_plan(d, pt, p, outs_p):
         r = pymupdf.Rect(xa, g["hdr_strip"][0], xb, min(g["hdr_strip"][1], first_y - 6))
         parts.append((p, r, "header"))
         seen = pt.text(p, r)
+        # Native image-only statements have no searchable header. Use their
+        # measured, separately checked header instead of splicing it in twice.
+        if d.get("mode") == "manual" and not seen.strip() and not pt.doc[p - 1].get_text().strip():
+            return xa, xb, parts, "רצועת הכותרת הסרוקה של עמוד זה, כולל התקופות ויחידות המידה"
     if not has_periods(seen):
         top = parts[0][1].y1 if parts else 0
         blk = colhdr_block(pt, p, top - 1, first_y - 2, xa, xb)
@@ -882,7 +886,13 @@ def report_images(book, d, img_no_start=1):
         return f"עמוד {p} בקובץ ה-PDF (מתוך {d['page_count']}{pr}) – {stmt}"
 
     def star_list(p):
-        return "; ".join(f"'{o['text']}' ({o['section']})" for o in by_page.get(p, []))
+        entries = []
+        for o in by_page.get(p, []):
+            section = L.star_section(o)
+            if o.get("sign_flipped") and o.get("policy_note"):
+                section += "; מודפס בחיוב, נרשם בשלילה רק בחיבור שני רכיבי התשלום"
+            entries.append(f"'{o['text']}' ({section})")
+        return "; ".join(entries)
 
     def stars_elsewhere(p):
         others = [q for q in star_pages if q != p]

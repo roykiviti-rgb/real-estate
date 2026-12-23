@@ -1,0 +1,93 @@
+{
+ "cf_pages": [
+  37,
+  38
+ ],
+ "columns": {
+  "c1": {
+   "months": 9,
+   "end": "2026-09-30",
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2026",
+   "audit": ""
+  },
+  "c2": {
+   "months": 9,
+   "end": "2025-09-30",
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2025",
+   "audit": ""
+  },
+  "c3": {
+   "months": 3,
+   "end": "2026-09-30",
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2026",
+   "audit": ""
+  },
+  "c4": {
+   "months": 3,
+   "end": "2025-09-30",
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2025",
+   "audit": ""
+  },
+  "c5": {
+   "months": 12,
+   "end": "2025-12-31",
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025",
+   "audit": ""
+  }
+ },
+ "line_items": {
+  "2": 5,
+  "1": 5
+ },
+ "line_notes": {
+  "1": "אשראי מבנקים ואחרים בעמ׳ 33, 103,707 – התחייבות שוטפת בלבד; גם קבלה וגם פירעון מוצגים בסעיף 5, בהתאם למחצית.",
+  "2": "פירעון ברוטו של אותו אשראי שוטף בלבד (עמ׳ 33) – סעיף 5.",
+  "3": "כמו בדוח Q2 2026 (עמ׳ 38, שורה 3 בגיליון המיפוי): (פירעון) הלוואות מבעלי מניות וצדדים קשורים – במאזן קיים גם חלק לא שוטף (הלוואה עם מועד פירעון); ערכים שליליים בלבד – סעיף 7, כמו בדוח Q1",
+  "4": "הנפקת אגרות חוב (סדרה א') – סעיף 3",
+  "5": "פירעון קרן אגרות חוב (סדרה א') – סעיף 8",
+  "6": "ריבית ששולמה מוצגת בדוח בפעילות מימון – סעיף 13."
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [
+   49,
+   50
+  ],
+  "board": []
+ },
+ "context_sections": {
+  "37": [
+   "פעילות שוטפת"
+  ],
+  "38": [
+   "פעילות השקעה",
+   "פעילויות שלא במזומן",
+   "נספח ב׳ – מזומנים שהתקבלו נטו בגין השקעה בליאם הנדסה גרופ"
+  ]
+ },
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   37,
+   38
+  ],
+  "text_layer": "usable",
+  "source_sha256": "5c579788c3e85ea7928f20dc00a314ac6f5ae90b4ff38926e37337e7fc9c2774",
+  "review_sha256": "e92eb8742dc592c1a9c857d816e9abb0f231759d90ea5859feb12dbfcde2370b",
+  "images_sha256": [
+   "c073b1f2d44ca4092907925f5d6366540a42908ac2153c3e5df974cc7e717c51",
+   "909ec5e00ec550f4f026fed04fa4c28b594739d4f50cbeb37b9ab32562112127",
+   "f513cf0476ac60b4ed3022d46b2820ff1a6c8fbdb9c22baeb0e2f789f2581ce2"
+  ],
+  "panels": [
+   "a18",
+   "b09"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ },
+ "column_notes": {
+  "c5": "במאזן ליום 31.12.2025 סומנו זכאים וריבית לשלם בסיווג מחדש (עמ׳ 33). אין סימון בתזרים או במימון בעמ׳ 37–38."
+ }
+}

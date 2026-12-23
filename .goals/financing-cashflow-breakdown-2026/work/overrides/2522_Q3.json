@@ -1,0 +1,118 @@
+{
+ "cf_pages": [
+  28,
+  29,
+  30
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 9,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c2": {
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 9,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c3": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 3,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c4": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 3,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c5": {
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025 מבוקר",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": "מבוקר"
+  }
+ },
+ "line_notes": {
+  "1": "אשראי בנקאי שוטף 379,977 והתחייבויות בנקאיות לא שוטפות 49,178 בעמ׳ 23. קבלת הלוואות ברוטו ללא תקופה – סעיף 4.",
+  "2": "פירעון של אותן הלוואות במאזן עמ׳ 23 – סעיף 7.",
+  "3": "דיבידנד ששולם לבעלי מניות החברה, מוצג בפעילות מימון – סעיף 11",
+  "4": "חכירה ללא פיצול לקרן וריבית בשורת התזרים – סעיף 10.",
+  "5": "דיבידנד לבעלי זכויות שאינן מקנות שליטה בחברות בנות",
+  "6": "הנפקת מניות בניכוי הוצאות הנפקה – סעיף 1"
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [],
+  "board": []
+ },
+ "outside": [
+  {
+   "info": "interest",
+   "section": "גילוי בנספח לדוח תזרימי המזומנים – נכלל בפעילות שוטפת",
+   "page": 29,
+   "text": "ריבית ששולמה",
+   "policy_note": "נספח א׳: ההפניה בעמ׳ 28 ופירוט התשלום בעמ׳ 29",
+   "values": [
+    -17992,
+    -20817,
+    -5811,
+    -6912,
+    -27111
+   ],
+   "raw": [
+    "(17,992)",
+    "(20,817)",
+    "(5,811)",
+    "(6,912)",
+    "(27,111)"
+   ],
+   "bbox": [
+    84.84,
+    619.56,
+    573.27,
+    633.35
+   ]
+  }
+ ],
+ "context_sections": {
+  "28": [
+   "פעילות שוטפת",
+   "פעילות השקעה"
+  ],
+  "29": [
+   "פירוט ההתאמות לפעילות שוטפת – נספח א׳ לפי עמ׳ 28"
+  ],
+  "30": [
+   "נספח ב׳ – פעולות מהותיות שלא במזומן"
+  ]
+ },
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   28,
+   29,
+   30
+  ],
+  "text_layer": "usable",
+  "source_sha256": "565c7f9108faf0abe010af0ae838e7f84dd511623f9f728bf90507c3a7cd3f4b",
+  "review_sha256": "417b86701a6c5ec0093e0a3c30845ce27e8e7a05269fed4d98a53a07dfed1f82",
+  "images_sha256": [
+   "70fbc0ef4cd6ead519c235cb52c9339f8b17220372fb07bd0e42a84d34e05ff4",
+   "5d1a2b41a5a537f70faaa1a64f1d4f60c1d2609258d3d6fa03ce37e47fadb597",
+   "6bcb3419d974bf4837343d777ffdc45137356a596c714c8a99df6afbcc4bd1f8",
+   "04d3115ad1d69e14038ce11bb67060ab7da2190f81cd8058e8fc304de647b647",
+   "bbcdf18efebc263689188aa8d77d702a7fea69a4d4281a63433f132b270a7f25"
+  ],
+  "panels": [
+   "a21",
+   "b11"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ }
+}

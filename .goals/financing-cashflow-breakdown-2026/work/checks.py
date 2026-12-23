@@ -3,9 +3,9 @@
 
 Usage (from any directory):
   python checks.py [--issuers 1618 1039 ...] [--verified-only] [--out <result.json>]
-Default scope: every issuer with final data. Results are written to a per-invocation folder
-%TEMP%\\fcf_run\\_runs\\checks_<time>_<pid>\\ (checks_result.json + checks_summary.txt) unless --out is
-given; the paths are printed. Exit code 0 when no unexplained MISMATCH.
+Default scope: every issuer with final data. Results are written in the update's
+.scratch folder (checks_result.json + checks_summary.txt) unless --out is given.
+Exit 0 only with no unexplained mismatch, item, disclosure or N/A.
 
 Explanations of genuine differences (restatement, reclassification, source rounding) live in
   work/overrides/<issuer>_checks.json   {"<check>|<issuer>|<period label>|<key>": "explanation", ...}
@@ -13,7 +13,8 @@ Explanations of genuine differences (restatement, reclassification, source round
   work/check_explanations.json          (same format, global).
 For C1 a report-specific key is also accepted (and tried first), because the same column label can occur
 in both reports:  "C1|<issuer>|Q1 2026|<period label>|total".
-C2-item rows are informational (INFO): item-level differences when the totals agree.
+C2-item and C2/C3-info differences are informational, including when totals differ.
+The December update uses the report-pair-specific explanations.json under L.UPDATE.
 """
 import sys
 
@@ -22,16 +23,17 @@ import argparse  # noqa: E402
 import glob  # noqa: E402
 import os  # noqa: E402
 import re  # noqa: E402
+from itertools import combinations
 
 import fcf_lib as L  # noqa: E402
 
-KEYS = [str(i) for i in range(1, 15)] + ["other", "total"]
+KEYS = [str(i) for i in range(1, 15)] + ["other", "total", "interest", "dividend"]
 
 
 def load_all(issuers=None, include_unverified=True):
     out = {}
-    for p in sorted(glob.glob(os.path.join(L.DATA_DIR, "*_Q[12].json"))):
-        m = re.match(r"(\d+)_(Q[12])\.json$", os.path.basename(p))
+    for p in sorted(glob.glob(os.path.join(L.DATA_DIR, "*_Q*.json"))):
+        m = re.fullmatch(r"(\d+)_(Q[123])\.json", os.path.basename(p))
         if not m or (issuers and m.group(1) not in issuers):
             continue
         d = L.load_json(p)
@@ -45,6 +47,8 @@ def col_values(d, k):
     v = {i: d["items"][i][k] for i in d["items"]}
     v["other"] = d["other"][k]
     v["total"] = d["total"][k]
+    for star in ("interest", "dividend"):
+        v[star] = d["info"][star]["values"][k]
     return v
 
 
@@ -54,6 +58,10 @@ def find_col(d, months, end):
 
 
 def key_label(key):
+    if key == "interest":
+        return L.INFO_INT_LABEL
+    if key == "dividend":
+        return L.INFO_DIV_LABEL
     if key == "total":
         return L.TOTAL_LABEL
     if key == "other":
@@ -62,7 +70,16 @@ def key_label(key):
 
 
 def eq(a, b):
-    return abs((a or 0) - (b or 0)) < 1e-6
+    return abs(a - b) < 1e-6
+
+
+def comparable(first, later):
+    """Factor for checks ONLY. All amounts in deliverables retain the printed scale."""
+    a, b = first["units"], later["units"]
+    if a["currency"] != b["currency"]:
+        raise ValueError(f"currency change requires review: {first['issuer']} {a} {b}")
+    scale = {"אלפים": 1_000, "מיליונים": 1_000_000}
+    return scale[b["units"]] / scale[a["units"]]
 
 
 def run_checks(data):
@@ -78,46 +95,33 @@ def run_checks(data):
                 res.append({"check": "C1", "issuer": issuer, "company": name, "report": d["report_label"],
                             "period": c["label"], "key": "total", "expected": d["total"][k], "actual": s,
                             "diff": diff, "status": "OK" if eq(diff, 0) else "MISMATCH", "verified": ver[q]})
-        if "Q1" not in reps or "Q2" not in reps:
-            continue
-        q1, q2 = reps["Q1"], reps["Q2"]
-        both = ver["Q1"] and ver["Q2"]
-        # C2 (totals = mandatory; items = informational)
-        for year in (2026, 2025):
-            a = find_col(q1, 3, f"{year}-03-31")
-            b6 = find_col(q2, 6, f"{year}-06-30")
-            b3 = find_col(q2, 3, f"{year}-06-30")
-            if a is None or b6 is None or b3 is None:
-                res.append({"check": "C2", "issuer": issuer, "company": name, "report": "Q1 vs Q2",
-                            "period": f"{year}", "key": "total", "status": "N/A", "verified": both,
-                            "note": "חסרה עמודה מתאימה (3 חודשים בדוח Q1 / 6 ו-3 חודשים בדוח Q2)"})
-                continue
-            va, v6, v3 = col_values(q1, a), col_values(q2, b6), col_values(q2, b3)
-            for key in KEYS:
-                derived = round(v6[key] - v3[key], 6)
-                diff = round(va[key] - derived, 6)
-                mandatory = key == "total"
-                if not mandatory and eq(diff, 0):
+        # C2: adjacent cumulative reports, both years; C3: every common annual pair.
+        for q, t in combinations(sorted(reps), 2):
+            first, later = reps[q], reps[t]
+            factor = comparable(first, later)
+            common = dict(issuer=issuer, company=name, report=f"{q} vs {t}", verified=ver[q] and ver[t])
+            comparisons = [("C3", 12, "2025-12-31", 12, "2025-12-31")]
+            if (q, t) in (("Q1", "Q2"), ("Q2", "Q3")):
+                m, a, b = (3, "03-31", "06-30") if q == "Q1" else (6, "06-30", "09-30")
+                comparisons.extend(("C2", m, f"{y}-{a}", m + 3, f"{y}-{b}") for y in (2026, 2025))
+            for chk, months, end, n, finish in comparisons:
+                period = L.period_label(months, end)
+                ia, ib = find_col(first, months, end), find_col(later, n, finish)
+                iq = find_col(later, 3, finish) if chk == "C2" else None
+                if ia is None or ib is None or (chk == "C2" and iq is None):
+                    res.append(dict(common, check=chk, period=period, key="total", status="N/A",
+                                    note="אין בדוחות את כל העמודות הנדרשות להשוואה"))
                     continue
-                res.append({"check": "C2" if mandatory else "C2-item", "issuer": issuer, "company": name,
-                            "report": "Q1 vs Q2", "period": f"3 חודשים שהסתיימו ב-31.03.{year}",
-                            "key": key, "expected": derived, "actual": va[key], "diff": diff, "verified": both,
-                            "status": ("OK" if eq(diff, 0) else "MISMATCH") if mandatory else "INFO"})
-        # C3
-        a = find_col(q1, 12, "2025-12-31")
-        b = find_col(q2, 12, "2025-12-31")
-        if a is None or b is None:
-            res.append({"check": "C3", "issuer": issuer, "company": name, "report": "Q1 vs Q2",
-                        "period": "שנה שהסתיימה ב-31.12.2025", "key": "total", "status": "N/A", "verified": both,
-                        "note": "עמודת שנת 2025 חסרה באחד הדוחות"})
-        else:
-            va, vb = col_values(q1, a), col_values(q2, b)
-            for key in KEYS:
-                diff = round(va[key] - vb[key], 6)
-                res.append({"check": "C3", "issuer": issuer, "company": name, "report": "Q1 vs Q2",
-                            "period": "שנה שהסתיימה ב-31.12.2025", "key": key, "expected": vb[key],
-                            "actual": va[key], "diff": diff, "verified": both,
-                            "status": "OK" if eq(diff, 0) else "MISMATCH"})
+                va, vb = col_values(first, ia), col_values(later, ib)
+                vq = col_values(later, iq) if iq is not None else {}
+                for key in KEYS:
+                    expected = round((vb[key] - vq.get(key, 0)) * factor, 6)
+                    diff = round(va[key] - expected, 6)
+                    typ = (chk + "-info" if key in ("interest", "dividend") else
+                           "C2-item" if chk == "C2" and key != "total" else chk)
+                    status = "OK" if eq(diff, 0) else ("INFO" if "-" in typ else "MISMATCH")
+                    res.append(dict(common, check=typ, period=period, key=key, expected=expected,
+                                    actual=va[key], diff=diff, status=status))
     return res
 
 
@@ -132,6 +136,9 @@ def explanations(issuers=None):
         if issuers and iss not in issuers:
             continue
         out.update({k: v for k, v in L.load_json(f).items() if not k.startswith("_")})
+    new = os.path.join(L.UPDATE, "explanations.json")
+    if os.path.exists(new):
+        out.update(L.load_json(new))
     return out
 
 
@@ -147,12 +154,17 @@ def expl_key_report(r):
 
 def explain(expl, r):
     """Explanation of a check row: the report-specific key first, then the generic key."""
-    return expl.get(expl_key_report(r)) or expl.get(expl_key(r), "")
+    if r.get("status") == "OK":
+        return ""
+    exact = expl.get(expl_key_report(r))
+    if exact or "Q3" in r["report"]:
+        return exact or ""
+    return expl.get(expl_key(r), "")
 
 
 def summary(res):
     out = []
-    for chk in ("C1", "C2", "C2-item", "C3"):
+    for chk in ("C1", "C2", "C2-item", "C2-info", "C3", "C3-info"):
         rs = [r for r in res if r["check"] == chk]
         if not rs:
             continue
@@ -177,7 +189,7 @@ def main():
     unexplained = []
     for r in res:
         r["explanation"] = explain(expl, r)
-        if r["status"] == "MISMATCH" and not r["explanation"]:
+        if r["status"] != "OK" and not r["explanation"]:
             unexplained.append(r)
     out = a.out or os.path.join(L.run_dir("checks"), "checks_result.json")
     L.save_json(res, out)

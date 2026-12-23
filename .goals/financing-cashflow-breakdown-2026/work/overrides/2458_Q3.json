@@ -1,0 +1,78 @@
+{
+ "cf_pages": [
+  47,
+  48
+ ],
+ "columns": {
+  "c1": {
+   "months": 9,
+   "end": "2026-09-30",
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2026",
+   "audit": ""
+  },
+  "c2": {
+   "months": 9,
+   "end": "2025-09-30",
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2025",
+   "audit": ""
+  },
+  "c3": {
+   "months": 3,
+   "end": "2026-09-30",
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2026",
+   "audit": ""
+  },
+  "c4": {
+   "months": 3,
+   "end": "2025-09-30",
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2025",
+   "audit": ""
+  },
+  "c5": {
+   "months": 12,
+   "end": "2025-12-31",
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025",
+   "audit": ""
+  }
+ },
+ "line_items": {
+  "3": 1
+ },
+ "line_notes": {
+  "1": "הלוואות לזמן ארוך, מכל סוגי המלווים – סעיף 4.",
+  "2": "הנפקת אגרות חוב, נטו – סעיף 3",
+  "3": "כמו בדוח Q2 2026 (עמ׳ 45, שורה 3 בגיליון המיפוי): הנפקת מניות וכתבי אופציה לראשונה לציבור (יולי 2025): לפי הדוח על השינויים בהון – מניות 154,440 וכתבי אופציה 24,010; שורת התזרים אינה מפוצלת → סעיף 1 (מוסכמה 6: מניות + כתבי אופציה)",
+  "4": "הלוואות לזמן ארוך, מכל סוגי המלווים – סעיף 7.",
+  "5": "אשראי לזמן קצר – סעיף 5. שורות ברוטו מסוכמות יחד ככל שמוצגות בנפרד.",
+  "6": "ריבית ששולמה מוצגת בדוח בפעילות מימון – סעיף 13."
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [
+   65
+  ],
+  "board": []
+ },
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   47,
+   48
+  ],
+  "text_layer": "usable",
+  "source_sha256": "34931c83c2e3eb9d28bf5e7667bd0c550dbfe0f84a53e968d976765448d29587",
+  "review_sha256": "c0378fb8e3b84946554bf5fb8ff64a62f4cd7f503e75e76c956697fe278b7c6b",
+  "images_sha256": [
+   "282a85510cf7e8229d897456fc53b9c013cfdeb164ced870071c92e26f3b8b10",
+   "80379297340538252a2df7e88919b5e14136c34a6524e699c920b5b9e386ddf5",
+   "0768b86276513d9288d4b842d0b1a2fa1894e49149aa10239160092ff732ec23"
+  ],
+  "panels": [
+   "a18",
+   "b09"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ }
+}

@@ -22,22 +22,23 @@ DATA_DIR = os.path.join(WORK, "data")
 OVERRIDES_DIR = os.path.join(WORK, "overrides")
 VERIFY_DIR = os.path.join(WORK, "verify")
 ROLES_PATH = os.path.join(WORK, "roles.json")
-# Scratch space OUTSIDE the WORKSPACE. Layout (parallel-safe):
-#   %TEMP%\fcf_run\<issuer>\...        everything produced for one company (review files, renders, tmp outputs)
-#   %TEMP%\fcf_run\_runs\<tag>_<pid>\  per-invocation results of multi-company commands (checks, validate, ...)
-TEMP_BASE = os.path.join(os.environ.get("TEMP") or os.environ.get("TMP") or os.path.expanduser("~"), "fcf_run")
+UPDATE = os.path.join(WORKSPACE, ".goals", "cashflow-update-dec-2026")
+ADDITIONS = os.path.join(UPDATE, "source_additions.json")
+QUARTERS = ("Q1", "Q2", "Q3")
+# The update runs only in its isolated worktree. Never write into the user's live workspace.
+TEMP_BASE = os.path.join(UPDATE, ".scratch", "fcf_run")
 MASTER_NAME = "סיכום פירוט תזרים מימון 2026 - כל החברות.xlsx"
 
 
 def temp_dir(*parts):
-    """Create and return a scratch folder under %TEMP%\\fcf_run (e.g. temp_dir('1618') or temp_dir('1618', 'review'))."""
+    """Create and return a scratch folder confined to the current update."""
     p = os.path.join(TEMP_BASE, *[str(x) for x in parts])
     os.makedirs(p, exist_ok=True)
     return p
 
 
 def run_dir(tag):
-    """Per-invocation scratch folder for multi-company commands: %TEMP%\\fcf_run\\_runs\\<tag>_<yyyymmdd-hhmmss>_<pid>."""
+    """Per-invocation scratch folder for multi-company commands."""
     import time
     return temp_dir("_runs", f"{tag}_{time.strftime('%Y%m%d-%H%M%S')}_{os.getpid()}")
 
@@ -77,8 +78,13 @@ SECTION_INVESTING = "פעילות השקעה"
 SECTION_APPX_OPERATING = "גילוי בנספח לדוח תזרימי המזומנים \u2013 נכלל בפעילות שוטפת"
 SECTION_APPX_INVESTING = "גילוי בנספח לדוח תזרימי המזומנים \u2013 נכלל בפעילות השקעה"
 SECTION_APPX_UNSTATED = "גילוי בנספח לדוח תזרימי המזומנים \u2013 הסעיף לא צוין (לא בפעילות מימון)"
+# Knowing the policy does not necessarily identify the section of the entire appendix amount.
+SECTION_APPX_BY_ASSET = "גילוי בנספח לדוח תזרימי המזומנים – ריבית בפעילות שוטפת; ריבית שהוונה מסווגת לפי הפריט שאליו הוונה"
+SECTION_APPX_INVENTORY = "גילוי בנספח לדוח תזרימי המזומנים – לפי המדיניות ריבית ששולמה בפעילות שוטפת; אין סיווג נפרד לריבית שהוונה למלאי"
+SECTION_APPX_BORROWINGS = "גילוי בנספח לדוח תזרימי המזומנים – ריבית על אג״ח והלוואות בפעילות שוטפת"
+QUALIFIED_SECTIONS = (SECTION_APPX_BY_ASSET, SECTION_APPX_INVENTORY, SECTION_APPX_BORROWINGS)
 STAR_SECTIONS = (SECTION_OPERATING, SECTION_INVESTING, SECTION_APPX_OPERATING, SECTION_APPX_INVESTING,
-                 SECTION_APPX_UNSTATED)
+                 SECTION_APPX_UNSTATED, *QUALIFIED_SECTIONS)
 # the extractor's generic label of a (*) line found in an appendix (= fcf_extract.APPENDIX_SECTION); finalize maps it
 # to SECTION_APPX_UNSTATED unless outside_sections states the section
 SECTION_APPX_AUTO = "נספח לדוח תזרים המזומנים (מחוץ לפעילות מימון)"
@@ -92,10 +98,21 @@ STAR_SIGN_REMARK = {   # orchestrator decision D3 (iteration 2, M5): remark on a
 }
 
 
+def star_section(o):
+    """Keep the same policy citation and its limits in both workbooks and the PDF captions."""
+    section = o["section"]
+    detail = o.get("policy_note", "").strip()
+    if section in QUALIFIED_SECTIONS and (o["info"] != "interest" or not detail):
+        raise ValueError("Qualified interest disclosures require a policy citation")
+    return f"{section}; {detail}" if detail else section
+
+
 def star_mapping_note(o):
     """Mapping-sheet note of a (*) line: where the report classifies / discloses it; for a line whose printed positive
     amount is recorded with the payment sign (override flag "sign_flipped", decision D3) the sign remark is appended."""
-    note = f"מסווג בדוח ב{o['section']}" if o["section"] in (SECTION_OPERATING, SECTION_INVESTING) else o["section"]
+    note = star_section(o)
+    if o["section"] in (SECTION_OPERATING, SECTION_INVESTING):
+        note = f"מסווג בדוח ב{note}"
     if o.get("sign_flipped"):
         note += "; " + STAR_SIGN_REMARK.get(o.get("info"), STAR_SIGN_REMARK["interest"])
     return note
@@ -166,7 +183,7 @@ def save_json(obj, path):
 
 
 def temp_path(name, issuer=None):
-    """Unique scratch path outside the WORKSPACE (for writing outputs before moving them in place).
+    """Unique scratch path inside the update (for writing outputs before moving them in place).
     Per-issuer sub-folder + pid in the name, so that parallel runs never share a file."""
     d = temp_dir(str(issuer) if issuer else "_misc")
     return os.path.join(d, f"tmp_{os.getpid()}_{name}")
@@ -190,10 +207,18 @@ _ROLES = None
 
 
 def load_roles():
-    """work/roles.json (shared, read-only for batch builders): {'sources': {'<issuer>_<Q>': rel}, 'files': {rel: {...}}}."""
+    """Accepted source decisions plus reviewed additional files. No silent supersession."""
     global _ROLES
     if _ROLES is None:
-        _ROLES = load_json(ROLES_PATH)
+        roles = load_json(ROLES_PATH)
+        if os.path.exists(ADDITIONS):
+            add = load_json(ADDITIONS)
+            for kind in ("sources", "files"):
+                overlap = roles[kind].keys() & add[kind].keys()
+                if overlap:
+                    raise ValueError(f"would overwrite accepted {kind}: {overlap}")
+                roles[kind].update(add[kind])
+        _ROLES = roles
     return _ROLES
 
 
@@ -217,6 +242,15 @@ def baseline_files():
     with open(os.path.join(GOAL_DIR, "baseline_files_sha256.csv"), encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):
             out[row["relative_path"]] = (int(row["bytes"]), row["sha256"])
+    return out
+
+
+def source_files():
+    """Source manifest including additions, without modifying the original 178 hashes."""
+    out = baseline_files()
+    for rel, info in load_roles()["files"].items():
+        if rel not in out:
+            out[rel] = (info["bytes"], info["sha256"])
     return out
 
 

@@ -1,0 +1,95 @@
+{
+ "cf_pages": [
+  46,
+  47,
+  48
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "ל-9 החודשים שהסתיימו ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 9,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c2": {
+   "header_text": "ל-9 החודשים שהסתיימו ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 9,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c3": {
+   "header_text": "ל-3 החודשים שהסתיימו ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 3,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c4": {
+   "header_text": "ל-3 החודשים שהסתיימו ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 3,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c5": {
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025 מבוקר",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": "מבוקר"
+  }
+ },
+ "line_notes": {
+  "1": "אשראי לזמן קצר – סעיף 5. שורות ברוטו מסוכמות יחד ככל שמוצגות בנפרד.",
+  "2": "הלוואות לזמן ארוך בנטו – תקבול בסעיף 4, תשלום בסעיף 7, לפי הסימן בכל עמודה.",
+  "3": "גיוס אג״ח סדרה א׳ (176,612), בדומה לשורת הגיוס בדוח המחצית – סעיף 3.",
+  "4": "דיבידנד לבעלי מניות החברה (האם), מוצג בפעילות מימון",
+  "5": "הון מניות החברה, בניכוי עלויות ככל שמוצגות.",
+  "6": "תקבול מותנה בגין הנפקת מניות, לא תמורה בגין צירוף עסקים. כמו התקבול מההנפקה נכלל בסעיף 1.",
+  "7": "ריבית במימון; שכבת הטקסט מפצלת את הפסיק בסכום הרבעוני. התשלום 5,292 בסוגריים בעמ׳ 47.",
+  "8": "חכירה ללא פיצול לקרן וריבית בשורת התזרים – סעיף 10."
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [
+   73,
+   74
+  ],
+  "board": []
+ },
+ "column_notes": {
+  "c3": "פירעון הלוואות נטו 12,818 ברבעון, לעומת קבלה נטו בתשעה חודשים. סעיפים 4 ו-7 נבדקים יחד כדי להשוות את הנטו למחצית."
+ },
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   46,
+   47,
+   48
+  ],
+  "text_layer": "usable",
+  "source_sha256": "c9eadc581cfa16ed32fa8f6c5802c662301d875795871dfc7d2511b5d091a055",
+  "review_sha256": "c11223345cd7deec1b3693871cb4ee9ddf3cbf73f8e2b4d742dbc5036a1b5b86",
+  "images_sha256": [
+   "70aef52efc9a412959d931ba0208209c14a2d4f79b8468ffd1414ca6dc2a08c7",
+   "b63d21d9fdf8af4d37a0885f5886d9db94faafdb6143c1c243d9369f46246341",
+   "18a5619cfdc72fcd0b90ef5d8a64cc78c235d49cec6e8f483f706353ec002402",
+   "ff8797fa6d884d935b8f2feffa84bfde953fdf6c3fbfcaa47a889ddf378ee8c0"
+  ],
+  "panels": [
+   "a09",
+   "b05"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ },
+ "context_sections": {
+  "46": [
+   "פעילות שוטפת"
+  ],
+  "47": [
+   "פעילות השקעה"
+  ],
+  "48": [
+   "סעיף א׳ – רכישת חברה שאוחדה לראשונה"
+  ]
+ }
+}

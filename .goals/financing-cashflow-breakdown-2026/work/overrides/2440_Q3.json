@@ -1,0 +1,96 @@
+{
+ "cf_pages": [
+  54,
+  55,
+  56
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 9,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c2": {
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 9,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c3": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 3,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c4": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 3,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c5": {
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025 מבוקר",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": "מבוקר"
+  }
+ },
+ "line_notes": {
+  "1": "התחייבות לבעל השליטה, מוצגת נטו (קבלה/פירעון) ללא ציון תקופה – סעיף 5 (R3)",
+  "2": "ריבית ששולמה מוצגת בדוח בפעילות מימון – סעיף 13.",
+  "3": "תשלום בגין חכירה – סעיף 10.",
+  "4": "שורת אשראי נטו ללא ציון תקופה – סעיף 5.",
+  "5": "הלוואה לזמן ארוך מאחרים, ביאור 3ל׳ – סעיף 4. במאזן עמ׳ 49 אשראי לא שוטף מאחרים 38,880.",
+  "6": "תמורה מהנפקת אגרות חוב, נטו מהוצאות ההנפקה – סעיף 3",
+  "7": "פירעון אגרות חוב – סעיף 8"
+ },
+ "line_text": {
+  "5": "קבלת הלוואה לזמן ארוך מאחרים"
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [
+   79,
+   80
+  ],
+  "board": []
+ },
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   54,
+   55,
+   56
+  ],
+  "text_layer": "usable",
+  "source_sha256": "ce431ec84c474a27e6397331055a1bdda5e51f3a0b9b8f2a84ddbc2f396db094",
+  "review_sha256": "4295453ac0647cf05caabf7c3c8ccb2a8e1c6eb195ced4ed76e875b204f56532",
+  "images_sha256": [
+   "22417a577e1c065f9423fd84fd9a331fae58a0a844bd9074e56ac92990cd7902",
+   "01484072e6b1ad9941e5a202334ce80c56b31e5807a33438dac286f1b5c690c5",
+   "4efa2a172e152ad9deb2ffaf3c07f0bd781a4224ee0321ce7f31cdb5163b4bf1",
+   "ed314925f75fcbc002c1aa5227b985d61e93a3b9f4abe34a25f04a4445f25079"
+  ],
+  "panels": [
+   "a17",
+   "b09"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ },
+ "context_sections": {
+  "54": [
+   "פעילות שוטפת"
+  ],
+  "55": [
+   "פעילות השקעה",
+   "נספח א׳ – חברה בת שאוחדה לראשונה"
+  ],
+  "56": [
+   "נספח ב׳ – איבוד שליטה בחברה מוחזקת",
+   "נספח ג׳ – פעילות מהותית שאינה במזומן"
+  ]
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "cf_pages": [
+  42
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "לתשעה חודשים שהסתיימו ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 9,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c2": {
+   "header_text": "לתשעה חודשים שהסתיימו ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 9,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c3": {
+   "header_text": "לשלושה חודשים שהסתיימו ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 3,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c4": {
+   "header_text": "לשלושה חודשים שהסתיימו ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 3,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c5": {
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025 מבוקר",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": "מבוקר"
+  }
+ },
+ "line_notes": {
+  "1": "הלוואות ממוסדות פיננסיים שוטפות ולא שוטפות (עמ׳ 39). נטו מעלויות העסקה, לא מקוזז בפירעונות – סעיף 4.",
+  "2": "תקבול מהנפקת אגרות חוב.",
+  "3": "פירעון ברוטו של אותן הלוואות (עמ׳ 39) – סעיף 7.",
+  "4": "ריבית ששולמה מוצגת בדוח בפעילות מימון – סעיף 13.",
+  "5": "חלוקה לבעלי הישות המדווחת בנטו – סעיף 11 בלבד. בשונה מהדוחות הקודמים אין כאן שורת השקעות בעלים נפרדת. לא בוצע פיצול משוער."
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [],
+  "board": []
+ },
+ "column_notes": {
+  "c5": "בעמ׳ 42 חלוקות בעלים נטו (64,438). ב-Q1 וב-Q2 שתי שורות: 65,529 ו-(130,967), נטו (65,438). הפער 1,000 תואם לפער הסכימה הקודם; סך המימון (267,919) זהה. הדוחות הקודמים נשמרו כלשונם."
+ },
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   42
+  ],
+  "text_layer": "usable",
+  "source_sha256": "c103436e794b67e13e592d7db702be6d60d12cd152ac1425d73fd4eea0bdf2c6",
+  "review_sha256": "9c2f06a89ea3209443242ce0afce0567712bee2fcda16f0e93f38536bf9447b9",
+  "images_sha256": [
+   "3bd97508728131e2aff9913072000ac70f1e4d5dd20c9f3373a4c3eda8115a6d",
+   "2a0fd1b3ae119584d0d0b89e163825918998e31c6812494020d55a71509af9d4"
+  ],
+  "panels": [
+   "a21",
+   "b11"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "1744045": {
+  "id": 1744045,
+  "reporterId": 1969,
+  "publishDate": "2026-05-27T11:36:02.72",
+  "title": "תשקיף להשלמה ותשקיף מדף מיום 27.5.26",
+  "formId": "ת012",
+  "correctives": [],
+  "url": "https://maya.tase.co.il/he/reports/1744045",
+  "metadata": "https://maya.tase.co.il/api/v1/reports/1744045",
+  "files": [
+   {
+    "name": "תשקיף_סופי_להנגשה_isa.pdf",
+    "url": "https://mayafiles.tase.co.il/rpdf/1744001-1745000/P1744045-00.pdf",
+    "path": "1969 - קבוצת אביב ושות' נדל_ן 1963 בע_מ\\1969_קבוצת אביב ושות' נדל_ן 1963 בע_מ_2026_Q1_1744045.pdf",
+    "sha256": "fff8fddb4dc0b4565ae3a703b9a6e751c0747169f6e68f1de2834b655914b416",
+    "bytes": 5821137,
+    "pages": 599
+   }
+  ]
+ },
+ "1749498": {
+  "id": 1749498,
+  "reporterId": 1969,
+  "publishDate": "2026-06-16T11:16:04.73",
+  "title": "תיקון תשקיף להשלמה ותשקיף מדף מיום 27.5.26",
+  "formId": "ת017",
+  "correctives": [
+   {
+    "id": 1749498,
+    "publishDate": "2026-06-16T11:16:04.73",
+    "title": "תיקון תשקיף להשלמה ותשקיף מדף מיום 27.5.26",
+    "formId": "ת017"
+   },
+   {
+    "id": 1744045,
+    "publishDate": "2026-05-27T11:36:02.72",
+    "title": "תשקיף להשלמה ותשקיף מדף מיום 27.5.26",
+    "formId": "ת012"
+   }
+  ],
+  "url": "https://maya.tase.co.il/he/reports/1749498",
+  "metadata": "https://maya.tase.co.il/api/v1/reports/1749498",
+  "files": [
+   {
+    "name": "קבוצת_אביב_תיקון_תשקיף_סופי_isa.pdf",
+    "url": "https://mayafiles.tase.co.il/rpdf/1749001-1750000/P1749498-00.pdf",
+    "path": "1969 - קבוצת אביב ושות' נדל_ן 1963 בע_מ\\1969_קבוצת אביב ושות' נדל_ן 1963 בע_מ_2026_Q1_1749498.pdf",
+    "sha256": "92c702e836e59d5b9a3c76ea25a5f17f0a213bb144d8bb620f0c494dc0ff9b8f",
+    "bytes": 2900486,
+    "pages": 161
+   },
+   {
+    "name": "Aviv_Tikun_16062026_isa.pdf",
+    "url": "https://mayafiles.tase.co.il/rpdf/1749001-1750000/P1749498-01.pdf",
+    "path": "1969 - קבוצת אביב ושות' נדל_ן 1963 בע_מ\\1969_קבוצת אביב ושות' נדל_ן 1963 בע_מ_2026_Q1_1749498-01.pdf",
+    "sha256": "1b913ca515021103b353fca70bedcd6416d8d9854c5a153a40b6094b5847cfbc",
+    "bytes": 6824992,
+    "pages": 600
+   }
+  ]
+ },
+ "1745117": {
+  "id": 1745117,
+  "reporterId": 2557,
+  "publishDate": "2026-05-28T21:20:04.163",
+  "title": "תשקיף להשלמה ותשקיף מדף מיום 29.5.26",
+  "formId": "ת012",
+  "correctives": [],
+  "url": "https://maya.tase.co.il/he/reports/1745117",
+  "metadata": "https://maya.tase.co.il/api/v1/reports/1745117",
+  "files": [
+   {
+    "name": "תשקיף_תדהר_סופי_ומונגש_לפרסום_isa.pdf",
+    "url": "https://mayafiles.tase.co.il/rpdf/1745001-1746000/P1745117-00.pdf",
+    "path": "2557 - קבוצת תדהר בע_מ\\2557_קבוצת תדהר בע_מ_2026_Q1_1745117.pdf",
+    "sha256": "16c5cc4c21977755392988523eead0bcdbb6e3f08423768bce1e8d722679e011",
+    "bytes": 14773694,
+    "pages": 603
+   }
+  ]
+ },
+ "1744222": {
+  "id": 1744222,
+  "reporterId": 2567,
+  "publishDate": "2026-05-27T16:05:05.197",
+  "title": "תשקיף להשלמה ותשקיף מדף מיום 28.5.26",
+  "formId": "ת012",
+  "correctives": [],
+  "url": "https://maya.tase.co.il/he/reports/1744222",
+  "metadata": "https://maya.tase.co.il/api/v1/reports/1744222",
+  "files": [
+   {
+    "name": "ת012_סופי_מיום_27052026_isa.pdf",
+    "url": "https://mayafiles.tase.co.il/rpdf/1744001-1745000/P1744222-00.pdf",
+    "path": "2567 - רם מוגרבי ארדיטי בע_מ\\2567_רם מוגרבי ארדיטי בע_מ_2026_Q1_1744222.pdf",
+    "sha256": "9b0fb7d4043c717b0bde7d21a31718aba7afb6929109a10a80339b79297a765f",
+    "bytes": 8783507,
+    "pages": 470
+   }
+  ]
+ },
+ "1744706": {
+  "id": 1744706,
+  "reporterId": 2570,
+  "publishDate": "2026-05-28T12:40:06.81",
+  "title": "תשקיף ותשקיף מדף מיום 29.5.26",
+  "formId": "ת012",
+  "correctives": [],
+  "url": "https://maya.tase.co.il/he/reports/1744706",
+  "metadata": "https://maya.tase.co.il/api/v1/reports/1744706",
+  "files": [
+   {
+    "name": "תשקיף_סופי_isa.pdf",
+    "url": "https://mayafiles.tase.co.il/rpdf/1744001-1745000/P1744706-00.pdf",
+    "path": "2570 - ס.י לאונרדו התחדשות עירונית בע_מ\\2570_ס.י לאונרדו התחדשות עירונית בע_מ_2026_Q1_1744706.pdf",
+    "sha256": "ce6ece8e4f35988f94ae20fe3cce3a86a7fadf87fde519af46235d92bcc74226",
+    "bytes": 10267838,
+    "pages": 525
+   }
+  ]
+ },
+ "1752266": {
+  "id": 1752266,
+  "reporterId": 2570,
+  "publishDate": "2026-06-28T17:19:04.547",
+  "title": "תיקון תשקיף להשלמה ותשקיף מדף מיום 28.6.26",
+  "formId": "ת017",
+  "correctives": [
+   {
+    "id": 1752266,
+    "publishDate": "2026-06-28T17:19:04.547",
+    "title": "תיקון תשקיף להשלמה ותשקיף מדף מיום 28.6.26",
+    "formId": "ת017"
+   },
+   {
+    "id": 1744706,
+    "publishDate": "2026-05-28T12:40:06.81",
+    "title": "תשקיף ותשקיף מדף מיום 29.5.26",
+    "formId": "ת012"
+   }
+  ],
+  "url": "https://maya.tase.co.il/he/reports/1752266",
+  "metadata": "https://maya.tase.co.il/api/v1/reports/1752266",
+  "files": [
+   {
+    "name": "תיקון_תשקיף_מיום_2862026_isa.pdf",
+    "url": "https://mayafiles.tase.co.il/rpdf/1752001-1753000/P1752266-00.pdf",
+    "path": "2570 - ס.י לאונרדו התחדשות עירונית בע_מ\\2570_ס.י לאונרדו התחדשות עירונית בע_מ_2026_Q1_1752266.pdf",
+    "sha256": "545ce85e4db056a23448e18f9d0d061adbe4ce5939d3c118b27a7a55a62acde2",
+    "bytes": 1540519,
+    "pages": 105
+   },
+   {
+    "name": "תיקון_תשקיף_מלא_isa.pdf",
+    "url": "https://mayafiles.tase.co.il/rpdf/1752001-1753000/P1752266-01.pdf",
+    "path": "2570 - ס.י לאונרדו התחדשות עירונית בע_מ\\2570_ס.י לאונרדו התחדשות עירונית בע_מ_2026_Q1_1752266-01.pdf",
+    "sha256": "91c0ccb1110be33dd2e6a0c55fbd2b2be105d51993693e780f627212b4008dc6",
+    "bytes": 15794291,
+    "pages": 529
+   }
+  ]
+ },
+ "1745130": {
+  "id": 1745130,
+  "reporterId": 2574,
+  "publishDate": "2026-05-28T22:16:02.28",
+  "title": "תשקיף להשלמה ותשקיף מדף מיום 29.5.26",
+  "formId": "ת012",
+  "correctives": [],
+  "url": "https://maya.tase.co.il/he/reports/1745130",
+  "metadata": "https://maya.tase.co.il/api/v1/reports/1745130",
+  "files": [
+   {
+    "name": "תשקיף_להגשה_isa.pdf",
+    "url": "https://mayafiles.tase.co.il/rpdf/1745001-1746000/P1745130-00.pdf",
+    "path": "2574 - עמים יזמות בע_מ\\2574_עמים יזמות בע_מ_2026_Q1_1745130.pdf",
+    "sha256": "a1ecd665a68f71b5026740864d47fdac4ba44771318c740c14603bad3a3725c6",
+    "bytes": 9250032,
+    "pages": 486
+   }
+  ]
+ },
+ "1744960": {
+  "id": 1744960,
+  "reporterId": 2559,
+  "publishDate": "2026-05-28T17:45:04.647",
+  "title": "תשקיף להשלמה ותשקיף מדף מיום 29.5.26",
+  "formId": "ת012",
+  "correctives": [],
+  "url": "https://maya.tase.co.il/he/reports/1744960",
+  "metadata": "https://maya.tase.co.il/api/v1/reports/1744960",
+  "files": [
+   {
+    "name": "BST_T9_clean_isa.pdf",
+    "url": "https://mayafiles.tase.co.il/rpdf/1744001-1745000/P1744960-00.pdf",
+    "path": "2559 - קבוצת בסט א.ע.ו בע_מ\\2559_קבוצת בסט א.ע.ו בע_מ_2026_Q1_1744960.pdf",
+    "sha256": "0f9a94cfaadd53ad271575cb359bfca93fcfec69c2297782dc783a3771b246ab",
+    "bytes": 8600450,
+    "pages": 410
+   }
+  ]
+ }
+}

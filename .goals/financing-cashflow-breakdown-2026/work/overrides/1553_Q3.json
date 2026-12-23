@@ -1,0 +1,111 @@
+{
+ "cf_pages": [
+  50,
+  51
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 9,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c2": {
+   "header_text": "לתקופה של תשעה חודשים שהסתיימה ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 9,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c3": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2026 בלתי מבוקר",
+   "months": 3,
+   "end": "2026-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c4": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 30 בספטמבר 2025 בלתי מבוקר",
+   "months": 3,
+   "end": "2025-09-30",
+   "audit": "בלתי מבוקר"
+  },
+  "c5": {
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025 מבוקר",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": "מבוקר"
+  }
+ },
+ "line_notes": {
+  "1": "פירעון אגרות חוב",
+  "2": "הון מניות החברה, בניכוי עלויות ככל שמוצגות.",
+  "3": "תקבול מהנפקת אגרות חוב.",
+  "4": "אשראי לזמן קצר – סעיף 5. שורות ברוטו מסוכמות יחד ככל שמוצגות בנפרד.",
+  "5": "שורת אשראי נטו ללא ציון תקופה – סעיף 5.",
+  "6": "הלוואות לזמן ארוך בנטו – תקבול בסעיף 4, תשלום בסעיף 7, לפי הסימן בכל עמודה.",
+  "7": "דיבידנד לבעלי מניות החברה (האם), מוצג בפעילות מימון",
+  "8": "עסקת הון עם בעלי זכויות שאינן מקנות שליטה.",
+  "9": "חכירה ללא פיצול לקרן וריבית בשורת התזרים – סעיף 10."
+ },
+ "line_text": {
+  "9": "פירעון התחייבות בגין חכירה"
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [
+   64
+  ],
+  "board": []
+ },
+ "zoom_blank_cells": true,
+ "outside": [
+  {
+   "info": "interest",
+   "section": "פעילות שוטפת",
+   "page": 50,
+   "text": "ריבית ששולמה",
+   "values": [
+    -62018,
+    -49218,
+    -17031,
+    -19277,
+    -72756
+   ],
+   "raw": [
+    "(62,018)",
+    "(49,218)",
+    "(17,031)",
+    "(19,277)",
+    "(72,756)"
+   ],
+   "bbox": [
+    39.48,
+    578.43,
+    530.42,
+    589.47
+   ]
+  }
+ ],
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   50,
+   51
+  ],
+  "text_layer": "usable",
+  "source_sha256": "dc560c91b2478950bee120f0a1f0116006b2f09fc7fabd14292a734d20b4f02b",
+  "review_sha256": "75a762be23b4be18638601207ed342100a5caff4931c492848518fa98f2810dc",
+  "images_sha256": [
+   "5211f908a0b7334c250a2d351b40300ee3879b9b340084f2ed176e7c1f8970d2",
+   "226d27a5e165aa0bc794a03820f72192189fb9e44919a611b138fff0903246a9",
+   "a0f1f4e01bb72a650afb025206132eaf54a10b90d3563ce0900bf848c66e9070",
+   "d618f3c89c167d4d2bd007fc09495ea36aa4d63ba8f559f7f1364e87e4275c85"
+  ],
+  "panels": [
+   "a09",
+   "b05"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ }
+}

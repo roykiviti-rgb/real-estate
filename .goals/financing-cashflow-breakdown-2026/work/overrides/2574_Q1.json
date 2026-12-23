@@ -1,0 +1,70 @@
+{
+ "cf_pages": [
+  431
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "3 חודשים שהסתיימו ביום 31 במרץ 2026 (לא מבוקר)",
+   "months": 3,
+   "end": "2026-03-31",
+   "audit": "לא מבוקר"
+  },
+  "c2": {
+   "header_text": "3 חודשים שהסתיימו ביום 31 במרץ 2025 (לא מבוקר)",
+   "months": 3,
+   "end": "2025-03-31",
+   "audit": "לא מבוקר"
+  },
+  "c3": {
+   "header_text": "שנה שהסתיימה ביום 31 בדצמבר 2025 (מבוקר)",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": "מבוקר"
+  }
+ },
+ "line_items": {
+  "2": 5,
+  "3": 5
+ },
+ "line_notes": {
+  "2": "יתרת הצדדים הקשורים מוצגת בהתחייבויות השוטפות בלבד (עמ׳ 428, 34,477 בסוף 2025) – סעיף 5.",
+  "3": "פירעון מאותה קבוצת מלווים שוטפת בלבד בעמ׳ 428 – סעיף 5.",
+  "6": "ריבית ששולמה מוצגת בדוח בפעילות מימון – סעיף 13.",
+  "4": "אשראי מתאגידים בנקאיים ואחרים בעמ׳ 428: 820,483 שוטף ו-472,924 לא שוטף; שורת קבלה ברוטו ללא פיצול, סעיף 4.",
+  "5": "הפירעון ברוטו של אותו אשראי מעורב (עמ׳ 428) – סעיף 7."
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [],
+  "board": []
+ },
+ "report_notes": [
+  "השלמת רבעון ראשון: דוחות הביניים המאוחדים ליום 31.3.2026 שצורפו לתשקיף (דיווח 1745130, עמ׳ 431). הדוח לא הופיע כדיווח רבעוני נפרד בחיפוש הפיננסי במאיה."
+ ],
+ "drop_lines": [
+  1
+ ],
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   431
+  ],
+  "text_layer": "usable",
+  "source_sha256": "a1ecd665a68f71b5026740864d47fdac4ba44771318c740c14603bad3a3725c6",
+  "review_sha256": "35ae1f330f462cb98f9574a200df3d39f17383cc5e6310c718427749d76bea2c",
+  "images_sha256": [
+   "3dbd8e9dddecc2aabb47f0d2985f64d4b49195c28a4931decf9aacfabaf30b11",
+   "965770105d82854dc64738034eaa8aeda18bd419cd95b122d7fd89bf3351122e"
+  ],
+  "panels": [
+   "a02",
+   "b01"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ },
+ "column_notes": {
+  "c1": "בעמ׳ 429 בתשקיף סומנו בסיווג מחדש הוצאות והכנסות מימון ברווח הכולל של מרץ 2026, לא בעמודת 2025. אין סימון בתזרים או במימון בעמ׳ 431."
+ }
+}

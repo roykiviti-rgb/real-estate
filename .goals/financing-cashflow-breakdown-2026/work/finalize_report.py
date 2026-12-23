@@ -3,12 +3,13 @@
 (overrides/<issuer>_<Q>.json) into the final data file data/<issuer>_<Q>.json used by build_company,
 checks, build_master and validate.
 
-Usage (from any directory):  python finalize_report.py <issuer> <Q1|Q2>
+Usage (from any directory):  python finalize_report.py <issuer> <Q1|Q2|Q3>
 
 Two modes (full schema and examples: work/PIPELINE.md):
   * auto   (default)  the auto extraction is the base; the override file corrects it:
         columns {"c1": {"months":6,"end":"2026-06-30","restated":false,"header_text":"...","audit":"..."}}
         units {"units_text":"אלפי ש\"ח","currency":"ש\"ח","units":"אלפים"}
+        column_items {"<n>": [4,5,4,5,5]} for explicitly distinct instruments in the same printed row
         line_items {"<n>": item} | line_notes {"<n>": "..."} | line_text {"<n>": "verbatim"}
         line_values {"<n>": [v1, v2, ...]} | line_pages {"<n>": p} | line_bbox {"<n>": [x0,y0,x1,y1]}
         drop_lines [n, ...] | add_lines [{"after": n, "page": p, "text": "...", "item": 4, "values": [...],
@@ -99,8 +100,9 @@ def star_note(outs, extra=""):
     lines in order of appearance, joined by ' + ', then an optional report-specific remark."""
     secs = []
     for o in outs:
-        if o["section"] not in secs:
-            secs.append(o["section"])
+        section = L.star_section(o)
+        if section not in secs:
+            secs.append(section)
     note = " + ".join(secs)
     return f"{note}; {extra}" if extra else note
 
@@ -319,6 +321,13 @@ def finalize(issuer, q):
             ln["note"] = L.SUBTOTAL_TAG if not ln.get("note") or ln["note"] == L.SUBTOTAL_TAG else (
                 ln["note"] if L.SUBTOTAL_TAG in ln["note"] else f"{L.SUBTOTAL_TAG} \u2013 {ln['note']}")
         ln["resolved"] = [resolve(ln["item"], v) for v in ln["values"]]
+        specific = ov.get("column_items", {}).get(str(ln["n"]))
+        if specific is not None:
+            if (ln["item"] not in range(1, 15) or len(specific) != ncol or not ln.get("note_overridden")
+                    or any(item not in range(1, 15) for item in specific) or not ln["note"]):
+                raise ValueError("period-specific mappings require one numeric item per column and a source note")
+            ln["resolved"] = specific
+            ln["period_specific"] = True
         if ln["item"] not in ("text", "subtotal"):
             for v in ln["values"]:
                 if v is None:
@@ -367,7 +376,7 @@ def finalize(issuer, q):
             if len(o["values"]) != ncol:
                 raise SystemExit(f"outside line '{o.get('text')}' has {len(o['values'])} values, expected {ncol}")
         vals = [rnd(sum((o["values"][k] or 0) for o in outs)) for k in range(ncol)]
-        in_fin = any(ln["item"] in fin_items for ln in d["lines"])
+        in_fin = any(i in fin_items for ln in d["lines"] for i in ln["resolved"])
         if outs:
             note = star_note(outs, (ov.get("info_note_extra") or {}).get(kind, ""))
         elif in_fin:
@@ -403,7 +412,7 @@ def finalize(issuer, q):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("issuer")
-    ap.add_argument("q", choices=["Q1", "Q2"])
+    ap.add_argument("q", choices=L.QUARTERS)
     ap.add_argument("--allow-unverified", action="store_true", help="accepted for compatibility (no effect)")
     a = ap.parse_args()
     d = finalize(a.issuer, a.q)

@@ -1,0 +1,83 @@
+{
+  "base": "31ca7b2fc64a5be4635d6432139124ba8425f13c",
+  "source_sha256_verified": 285,
+  "baseline_hashes": 178,
+  "new_source_paths": 107,
+  "new_statements": 86,
+  "observations": 1068,
+  "primary": 906,
+  "mapping": 10372,
+  "index": 285,
+  "issues": 366,
+  "prior_observations": 648,
+  "prior_mapping": 6190,
+  "prior_index": 178,
+  "historical_financial_changes": 0,
+  "metadata_changes": {
+    "J": 81,
+    "AI": 25
+  },
+  "new_observations": 420,
+  "new_mapping": 4182,
+  "disclosure_review": {
+    "prior": "2b5cd2ab09c7b96bde08293a11334ce59c1f8236",
+    "master_text_differences": {
+      "נתונים!AE": 55,
+      "נתונים!AI": 68,
+      "מיפוי שורות!G": 20,
+      "מיפוי שורות!L": 65,
+      "חסרים והערות!K": 4
+    },
+    "periods_checked": 420,
+    "new_restatement_flags": 2,
+    "policy_citations": 10,
+    "policy_pages": 13,
+    "comparison_pages": 17,
+    "marked_column_anchors": 12,
+    "transcription": {
+      "pages": 194,
+      "financing_pages": 86,
+      "supplement_pages": 15,
+      "printed_labels": 828,
+      "year_marked": 82,
+      "headers": 420,
+      "information_lines": 41,
+      "visual_labels": 24,
+      "year_unmarked": 4
+    }
+  },
+  "master_sha256": "46aaafe56d19c0fd154a405839a6451208739e8f6e89daf40e0a513a578a9c8c",
+  "issuer_workbooks": 86,
+  "live_formulas": 2136,
+  "images": {
+    "covers": 86,
+    "full": 248,
+    "detail": 248,
+    "star": 125,
+    "context": 306,
+    "old_images": 607,
+    "new_images": 320
+  },
+  "comparisons": [
+    "C1: MISMATCH=12, OK=1056",
+    "C2: MISMATCH=58, OK=266",
+    "C2-item: INFO=142, OK=4718",
+    "C2-info: INFO=15, OK=633",
+    "C3: MISMATCH=16, OK=3872",
+    "C3-info: INFO=4, OK=482"
+  ],
+  "differences_by_scope": {
+    "new/C2-item": 76,
+    "new/C2": 31,
+    "baseline/C2-info": 7,
+    "new/C2-info": 8,
+    "baseline/C3-info": 2,
+    "baseline/C2-item": 66,
+    "baseline/C2": 27,
+    "new/C3": 16,
+    "new/C3-info": 2,
+    "baseline/C1": 10,
+    "new/C1": 2
+  },
+  "unexplained": 0
+}

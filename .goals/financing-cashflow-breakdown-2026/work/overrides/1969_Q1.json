@@ -1,0 +1,66 @@
+{
+ "cf_pages": [
+  454,
+  455
+ ],
+ "columns": {
+  "c1": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 31 במרץ 2026 (בלתי מבוקר)",
+   "months": 3,
+   "end": "2026-03-31",
+   "audit": "בלתי מבוקר"
+  },
+  "c2": {
+   "header_text": "לתקופה של שלושה חודשים שהסתיימה ביום 31 במרץ 2025 (בלתי מבוקר)",
+   "months": 3,
+   "end": "2025-03-31",
+   "audit": "בלתי מבוקר"
+  },
+  "c3": {
+   "header_text": "לשנה שהסתיימה ביום 31 בדצמבר 2025 (מבוקר)",
+   "months": 12,
+   "end": "2025-12-31",
+   "audit": "מבוקר"
+  }
+ },
+ "line_notes": {
+  "1": "אשראי לזמן קצר – סעיף 5. שורות ברוטו מסוכמות יחד ככל שמוצגות בנפרד.",
+  "2": "הלוואות לזמן ארוך, מכל סוגי המלווים – סעיף 4.",
+  "3": "הלוואות לזמן ארוך, מכל סוגי המלווים – סעיף 7.",
+  "4": "ריבית ששולמה מוצגת בדוח בפעילות מימון – סעיף 13."
+ },
+ "text_layer": "usable",
+ "other_cf_pages": {
+  "solo": [
+   472,
+   473
+  ],
+  "board": []
+ },
+ "report_notes": [
+  "השלמת רבעון ראשון: דוחות הביניים המאוחדים ליום 31.3.2026 שצורפו לתשקיף המתוקן (דיווח 1749498, עמ׳ 454–455). הדוח לא הופיע כדיווח רבעוני נפרד בחיפוש הפיננסי במאיה.",
+  "אותן שורות מימון וסכומים בשלוש העמודות נבדקו גם בתשקיף 1744045 עמ׳ 458–459. לא נלקחו הדוח השנתי, הנתונים הנפרדים או דוחות רוטשילד 22."
+ ],
+ "verified": {
+  "status": "verified",
+  "by": "Builder – cashflow update",
+  "date": "2026-12-22",
+  "pages_viewed": [
+   454,
+   455
+  ],
+  "text_layer": "usable",
+  "source_sha256": "1b913ca515021103b353fca70bedcd6416d8d9854c5a153a40b6094b5847cfbc",
+  "review_sha256": "fd12457bcb2fb0d2ad580f21a286081624746d7d7a4538af09022ed55e5950f0",
+  "images_sha256": [
+   "b05161ce668da9c3af914d5a13795149043de7d59fbd600646129e50de952073",
+   "b53a91e2fd4cc6c853cdeb1b68af21b0e4e327b4129238a9809db5a49121e6a5",
+   "10897029417f5c09db8fde55e44882fd2e112a2e7db66659a419417c5d38f17c"
+  ],
+  "panels": [
+   "a01",
+   "b01"
+  ],
+  "method": "Original page and 220 dpi financing/detail raster review in composite panels; period order, units, signed amounts, financing and information-only classifications checked. Independent word comparison and documented image-only resolutions in amounts.py. Desktop samples logged separately."
+ }
+}
